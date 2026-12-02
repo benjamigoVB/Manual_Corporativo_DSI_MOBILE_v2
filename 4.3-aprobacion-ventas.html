@@ -1,76 +1,351 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#102B78">
-    <title>DSISAC | Página en desarrollo</title>
-    <link rel="stylesheet" href="desarrollo.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>4.3 Aprobación de Ventas y opción "Abrir NP" - Documentación Oficial MOBILE</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <main class="container">
+  <!-- 1. Header Superior Global -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <!-- Botón menú hamburguesa para celulares -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de navegación">☰</button>
 
-        <header class="header">
-            <img src="IMAGENES/1-INTRODUCCION/1.1-DSI-MOBILE/LOGO_DSI.svg" alt="DSISAC Logo" class="logo">
-        </header>
+        <div class="logo-box">
+          <span class="logo-icon">📘</span>
+          <div class="logo-text-group">
+            <span class="logo-title">DSI MOBILE</span>
+            <span class="logo-subtitle">MANUAL DE USUARIO</span>
+          </div>
+        </div>
+      </div>
 
-        <section class="content">
+      <!-- Buscador superior con atajo de teclado Ctrl+K -->
+      <div class="global-search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="globalSearch" placeholder="Buscar referencia o contenido...">
+        <kbd class="shortcut-key">Ctrl+K</kbd>
+      </div>
 
-            <div class="illustration">
-                <div class="circle circle-one"></div>
-                <div class="circle circle-two"></div>
+      <div class="topbar-right">
+        <!-- Botón Modo Oscuro / Claro -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Cambiar tema visual" title="Modo Oscuro / Claro">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-                <div class="construction-icon">
-                    <span>⚙</span>
-                </div>
+  <!-- 2. Contenedor Maestro -->
+  <div class="layout-container">
 
-                <div class="floating-dot dot-one"></div>
-                <div class="floating-dot dot-two"></div>
-                <div class="floating-dot dot-three"></div>
+    <!-- Menú Lateral de Navegación -->
+    <aside class="sidebar">
+      <div class="sidebar-filter-wrapper">
+        <input type="text" id="sidebarSearch" placeholder="Filtrar por título...">
+      </div>
+
+      <nav class="nav-tree">
+        <!-- Grupo 1: Introducción y Entorno -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group1">
+            <span class="arrow">▶</span> 1. INTRODUCCIÓN Y ENTORNO
+          </button>
+          <ul class="nav-subitems" id="group1" style="display: none;">
+            <li><a href="index.html">1.1 ¿Qué es DSI MOBILE?</a></li>
+            <li><a href="1.2-autenticacion.html">1.2 Autenticación para mayor seguridad</a></li>
+            <li><a href="1.3-bandeja-principal.html">1.3 Bandeja principal</a></li>
+            <li><a href="1.4-opciones-configuracion.html">1.4 Opciones y configuración básica</a></li>
+          </ul>
+        </div>
+
+        <!-- Grupo 2: Consultas Comerciales y Cartera -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group2">
+            <span class="arrow">▶</span> 2. CONSULTAS COMERCIALES Y CARTERA
+          </button>
+          <ul class="nav-subitems" id="group2" style="display: none;">
+            <li><a href="2.1-reporte-stock.html">2.1 Reporte de Stock</a></li>
+            <li><a href="2.2-lista-precios.html">2.2 Lista de Precios</a></li>
+            <li><a href="2.3-estado-cuenta-cliente.html">2.3 Estado de Cuenta del Cliente</a></li>
+          </ul>
+        </div>
+
+        <!-- Grupo 3: Nota de Pedido en Campo -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group3">
+            <span class="arrow">▶</span> 3. NOTA DE PEDIDO EN CAMPO
+          </button>
+          <ul class="nav-subitems" id="group3" style="display: none;">
+            <li><a href="3.1-inicio-flujo.html">3.1 Inicio del flujo</a></li>
+            <li><a href="3.2-seleccion-cliente.html">3.2 Paso 1: Selección y validación del cliente</a></li>
+            <li><a href="3.3-registro-cliente-nuevo.html">3.3 Registro rápido de cliente nuevo</a></li>
+            <li><a href="3.4-tarjetas-repuestos.html">3.4 Paso 2: Tarjetas de Repuestos y Selección de Cantidades</a></li>
+            <li><a href="3.5-forma-cobro.html">3.5 Paso 3: Selección de Forma de Cobro</a></li>
+            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección del Tipo de Entrega</a></li>
+            <li><a href="3.7-opciones-grabado.html">3.7 Paso 5: Opciones de Grabado</a></li>
+            <li><a href="3.8-listado-consultas.html">3.8 Listado y consultas de Notas de Pedido a demanda</a></li>
+          </ul>
+        </div>
+
+        <!-- Grupo 4: Aprobaciones y Operaciones de Almacén -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group4">
+            <span class="arrow">▼</span> 4. APROBACIONES Y ALMACÉN
+          </button>
+          <ul class="nav-subitems" id="group4" style="display: block;">
+            <li><a href="4.1-estado-nuevo.html">4.1 Estado Nuevo</a></li>
+            <li><a href="4.2-estado-modificado.html">4.2 Edición y Estado Modificado</a></li>
+            <li class="active"><a href="4.3-aprobacion-ventas.html">4.3 Aprobación de Ventas y opción "Abrir NP"</a></li>
+            <li><a href="4.4-aprobacion-despacho.html">4.4 Aprobación de Despacho</a></li>
+            <li><a href="4.5-aprobacion-cobranzas.html">4.5 Aprobación de Cobranzas</a></li>
+            
+            <!-- Subgrupo anidado: 4.6 Preparación y Salida en Almacén -->
+            <li class="nav-subgroup">
+              <button class="group-toggle sub-toggle" data-target="subgroup-almacen">
+                <span class="arrow">▶</span> 4.6 Preparación y Salida en Almacén
+              </button>
+              <ul class="nav-nested-items" id="subgroup-almacen" style="display: none; padding-left: 14px;">
+                <li><a href="4.6.1-picking.html">Picking (Selección de repuestos)</a></li>
+                <li><a href="4.6.2-packing.html">Packing (Control y embalaje)</a></li>
+                <li><a href="4.6.3-asignacion-bultos.html">Asignación de Bultos (Rotulado final)</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+      <!-- Migas de pan -->
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <a href="index.html">Docs</a>
+        <span class="sep">/</span>
+        <a href="4.1-estado-nuevo.html">4. Aprobaciones y Almacén</a>
+        <span class="sep">/</span>
+        <span class="current">4.3 Aprobación de Ventas y opción "Abrir NP"</span>
+      </nav>
+
+      <!-- Encabezado de Página -->
+      <h1 class="page-title">4.3 Aprobación de Ventas y opción "Abrir NP"</h1>
+      <p class="lead-text">
+        Confirmación comercial de la Nota de Pedido, bloqueo de condiciones y reapertura controlada para realizar modificaciones[cite: 16].
+      </p>
+
+      <!-- Nota descriptiva principal -->
+      <div class="callout-box">
+        <span class="warning-icon">ℹ️</span>
+        <div class="callout-content">
+          <p>
+            <strong>Comportamiento del circuito de aprobación:</strong> Al aprobar ventas, el indicador <strong>VENTAS</strong> se ilumina en verde, la <strong>Nota de Pedido</strong> se sincroniza con DSI-NET ERP y se habilita la <strong>opción</strong> <em>Abrir</em>. Si se presiona <em>Abrir</em>, se anula la aprobación de ventas previa y la orden retorna al estado editable <strong>Abierta</strong>[cite: 16].
+          </p>
+        </div>
+      </div>
+
+      <!-- Sección 1: Confirmación Comercial mediante la Opción Aprobar Ventas -->
+      <section class="section-block">
+        <h2 class="section-title">1. Confirmación Comercial mediante la Opción Aprobar Ventas</h2>
+        <p class="section-subtext">
+          Al tocar la <strong>opción</strong> primaria azul <em>Aprobar Ventas</em> en la tarjeta de la <strong>Nota de Pedido</strong>, se despliega la ventana de confirmación <em>¿Aprobar Ventas?</em>, donde el <strong>asesor comercial</strong> puede revisar o actualizar las observaciones de la orden (hasta 254 caracteres) antes de confirmar con la <strong>opción</strong> <em>Sí, Aprobar</em>[cite: 16].
+        </p>
+
+        <!-- Galería de 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 1: Selección de Aprobar Ventas -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 280.png" alt="Selección de la opción Aprobar Ventas en la tarjeta" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Selección de la opción Aprobar Ventas</span>
+          </div>
 
-            <span class="status">
-                <span class="status-dot"></span>
-                EN CONSTRUCCIÓN
-            </span>
-
-            <h1>
-                Estamos construyendo
-                <span>algo nuevo.</span>
-            </h1>
-
-            <p class="description">
-                Estamos trabajando para ofrecerte una experiencia
-                digital renovada. Nuestra página web se encuentra
-                actualmente en desarrollo.
-            </p>
-
-            <div class="progress-container">
-                <div class="progress-label">
-                    <span>Preparando nuestra nueva web</span>
-                    <span class="progress-dots">...</span>
-                </div>
-
-                <div class="progress-bar">
-                    <div class="progress-fill"></div>
-                </div>
+          <!-- Pantalla 2: Ventana ¿Aprobar Ventas? -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 281.png" alt="Ventana de confirmación ¿Aprobar Ventas? con nota comercial" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Ventana de confirmación con ingreso de nota comercial</span>
+          </div>
 
-            <p class="thanks">
-                Gracias por tu paciencia y confianza.
-            </p>
+        </div>
+      </section>
 
-        </section>
+      <!-- Sección 2: Estado Aprobación de Ventas y Habilitación de Abrir -->
+      <section class="section-block">
+        <h2 class="section-title">2. Estado Aprobación de Ventas y Habilitación de Abrir</h2>
+        <p class="section-subtext">
+          Tras confirmar la operación, el sistema muestra una notificación de confirmación en la parte inferior, actualiza el estado de la tarjeta a <strong>APROBACIÓN DE VENTAS</strong>, ilumina en verde el indicador <strong>VENTAS</strong> y habilita las opciones inferiores <em>Abrir</em> y <em>Aprob. Despacho</em>[cite: 16].
+        </p>
 
-        <footer class="footer">
-            <div class="footer-line"></div>
-            <p>© 2026 DSISAC. Todos los derechos reservados.</p>
-            <span>Innovación · Tecnología · Soluciones</span>
-        </footer>
+        <!-- Mockup Centrado: 1 imagen -->
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
+          <div class="mobile-mockup-frame">
+            <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 282.png" alt="Tarjeta en estado Aprobación de Ventas con opciones Abrir y Aprob. Despacho" class="mobile-sharp-img">
+          </div>
+          <span class="mobile-caption">Nota de Pedido aprobada por ventas con confirmación inferior</span>
+        </div>
+      </section>
 
+      <!-- Sección 3: Advertencia de Anulación al Presionar Abrir -->
+      <section class="section-block">
+        <h2 class="section-title">3. Advertencia de Anulación al Presionar Abrir</h2>
+        <p class="section-subtext">
+          Cuando se requiere modificar una <strong>Nota de Pedido</strong> ya aprobada por ventas, al presionar la <strong>opción</strong> <em>Abrir</em> se muestra el mensaje de advertencia <em>¿Abrir Nota de Pedido?</em>, alertando que se anulará la aprobación vigente y que la orden volverá a estado pendiente editable al confirmar con <em>Sí</em>[cite: 16].
+        </p>
+
+        <!-- Galería de 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 1: Diálogo ¿Abrir Nota de Pedido? -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 283.png" alt="Advertencia de anulación al seleccionar Abrir Nota de Pedido" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Advertencia de anulación de aprobación al pulsar Abrir</span>
+          </div>
+
+          <!-- Pantalla 2: Reapertura del catálogo de repuestos -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 284.png" alt="Catálogo de repuestos reabierto tras confirmar la reapertura" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Catálogo de repuestos habilitado para modificación</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Sección 4: Edición Post-Reapertura y Estado Abierta -->
+      <section class="section-block">
+        <h2 class="section-title">4. Edición Post-Reapertura y Estado Abierta</h2>
+        <p class="section-subtext">
+          Confirmada la reapertura, el flujo dirige al catálogo de <strong>repuestos</strong> y al resumen editable para ajustar cantidades, forma de cobro o entrega en <strong>almacenes</strong> y guardar los cambios mediante <em>¿Guardar Cambios?</em>. Al finalizar, la tarjeta muestra el distintivo <strong>ABIERTA</strong>, el indicador <strong>VENTAS</strong> retorna a gris y se restauran las opciones <em>Editar</em> y <em>Aprobar Ventas</em>[cite: 16].
+        </p>
+
+        <!-- Galería de 3 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 1: Resumen con opción Guardar Cambios -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 285.png" alt="Resumen editado listo para guardar cambios" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Resumen editado con opción Guardar Cambios</span>
+          </div>
+
+          <!-- Pantalla 2: Confirmación ¿Guardar Cambios? -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 286.png" alt="Confirmación ¿Guardar Cambios? con observación de modificación" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Confirmación de cambios con registro de nota</span>
+          </div>
+
+          <!-- Pantalla 3: Tarjeta en estado ABIERTA -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.3-APROBACION-VENTAS/image 287.png" alt="Tarjeta actualizada con distintivo ABIERTA" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Tarjeta actualizada en estado Abierta</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Tabla de Datos Técnicos (Sin columnas ni badges numéricos) -->
+      <section class="section-block">
+        <h2 class="section-title">Ficha técnica de controles</h2>
+        <p class="section-subtext">
+          Detalle funcional de los elementos disponibles durante la aprobación comercial y la reapertura de la Nota de Pedido.
+        </p>
+
+        <div class="table-container">
+          <table class="tech-table">
+            <thead>
+              <tr>
+                <th>Control / Elemento</th>
+                <th>Tipo de Componente</th>
+                <th>Estado</th>
+                <th>Descripción Funcional</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-highlight">Opción Aprobar Ventas</td>
+                <td>Opción primaria azul</td>
+                <td>Activo</td>
+                <td>Abre el cuadro de diálogo de confirmación para autorizar comercialmente la Nota de Pedido.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Campo Nota del Pedido</td>
+                <td>Área de texto</td>
+                <td>Opcional</td>
+                <td>Permite confirmar o modificar las observaciones comerciales de la orden (hasta 254 caracteres).</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Opción Sí, Aprobar</td>
+                <td>Opción de confirmación</td>
+                <td>Activo</td>
+                <td>Registra la aprobación en DSI-NET ERP, cambia el indicador VENTAS a verde y habilita la opción Abrir.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Indicador VENTAS (en tarjeta)</td>
+                <td>Indicador visual de estado</td>
+                <td>Dinámico</td>
+                <td>Se ilumina en verde al aprobar ventas y retorna a gris si la Nota de Pedido es reabierta.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Opción Abrir</td>
+                <td>Opción secundaria contorneada</td>
+                <td>Activo</td>
+                <td>Solicita la reapertura de una Nota de Pedido aprobada por ventas para efectuar modificaciones.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Diálogo ¿Abrir Nota de Pedido?</td>
+                <td>Ventana de advertencia</td>
+                <td>Condicional</td>
+                <td>Advierte que se anulará la aprobación de ventas vigente y solicita confirmación mediante Sí o No.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Flujo de Edición Reabierto</td>
+                <td>Lista de repuestos y resumen</td>
+                <td>Editable</td>
+                <td>Permite ajustar cantidades de repuestos, forma de cobro o entrega en almacenes y grabar las modificaciones.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Distintivo ABIERTA</td>
+                <td>Etiqueta de estado</td>
+                <td>Informativo</td>
+                <td>Indica en la bandeja y el detalle que la Nota de Pedido fue reabierta y requiere una nueva aprobación[cite: 16].</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Paginación Inferior -->
+      <footer class="pagination-footer">
+        <a href="4.2-estado-modificado.html" class="nav-prev" style="text-decoration: none;">
+          <span class="nav-sub">ANTERIOR</span>
+          <span class="nav-link">← 4.2 Edición y Estado Modificado</span>
+        </a>
+        <a href="4.4-aprobacion-despacho.html" class="nav-next" style="text-decoration: none;">
+          <span class="nav-sub">SIGUIENTE</span>
+          <span class="nav-link">4.4 Aprobación de Despacho →</span>
+        </a>
+      </footer>
     </main>
+  </div>
 
+  <script src="main.js"></script>
 </body>
 </html>
