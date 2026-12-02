@@ -145,7 +145,7 @@
         <span class="warning-icon">ℹ️</span>
         <div class="callout-content">
           <p>
-            <strong>Consideración de Impacto de Estado en DSI-NET ERP:</strong> Elegir "No, Solo Grabar" guarda la orden como cotización (Estado Nuevo) y su comunicación no procede a despacho. Por el contrario, pulsar "Sí, Aprobar Ventas" autoriza los términos comerciales marcando la orden en cola directa de almacenes; el modal complementario permite agregar notas de entrega antes del grabado final, abriendo la pantalla de detalle con seguimiento histórico en línea de tiempo y emisión de comprobante en formato PDF.
+            <strong>Consideración de Impacto de Estado en DSI-NET ERP:</strong> Elegir "No, Solo Grabar" guarda la orden como cotización (Estado Nuevo) y no compromete stock. Por el contrario, pulsar "Sí, Aprobar Ventas" compromete el stock; el modal complementario permite agregar notas de entrega antes del grabado final, abriendo la pantalla de detalle con seguimiento histórico en línea de tiempo y emisión de comprobante en formato PDF.
           </p>
         </div>
       </div>
@@ -160,7 +160,7 @@
         <!-- Mockup Centrado: Resumen Final de la NP -->
         <div class="mobile-showcase" style="margin: 0 auto 16px;">
           <div class="mobile-mockup-frame">
-              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 229.png" alt="Resumen final de la Nota de Pedido" class="mobile-sharp-img"> 
+              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 268.png" alt="Resumen final de la Nota de Pedido" class="mobile-sharp-img"> 
           </div>
           <span class="mobile-caption">Resumen consolidado de la Nota de Pedido previo a la confirmación</span>
         </div>
@@ -179,7 +179,7 @@
           <!-- Mockup 1: Formulario de forma de cobro (Opción Grabar destacada) -->
           <div class="mobile-showcase" style="margin: 0 auto;">
             <div class="mobile-mockup-frame">
-                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 230.png" alt="Formulario de forma de cobro" class="mobile-sharp-img">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 269.png" alt="Formulario de forma de cobro" class="mobile-sharp-img">
             </div>
             <span class="mobile-caption">Formulario de forma de cobro</span>
           </div>
@@ -187,7 +187,7 @@
           <!-- Mockup 2: Formulario completado (Modal ¿Aprobar por Ventas?) -->
           <div class="mobile-showcase" style="margin: 0 auto;">
             <div class="mobile-mockup-frame">
-                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 231.png" alt="Formulario completado" class="mobile-sharp-img">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 270.png" alt="Formulario completado" class="mobile-sharp-img">
             </div>
             <span class="mobile-caption">Formulario completado</span>
           </div>
@@ -205,7 +205,7 @@
         <!-- Mockup Centrado: Modal Nota del Pedido -->
         <div class="mobile-showcase" style="margin: 0 auto 16px;">
           <div class="mobile-mockup-frame">
-              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 232.png" alt="Ventana modal emergente: Nota del Pedido" class="mobile-sharp-img"> 
+              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 271.png" alt="Ventana modal emergente: Nota del Pedido" class="mobile-sharp-img"> 
           </div>
           <span class="mobile-caption">Ventana modal emergente para ingresar notas u observaciones de despacho</span>
         </div>
@@ -213,50 +213,69 @@
 
       <!-- Sección 4: Detalle de la Nota de Pedido Grabada -->
       <section class="section-block">
-        <h2 class="section-title">4. Detalle de la Nota de Pedido grabada</h2>
+        <h2 class="section-title">4. Detalle de la Nota de Pedido Grabada</h2>
         <p class="section-subtext">
-          Presenta la vista completa de la orden registrada con correlativo oficial de cabecera, siglas de estado (Abierta, Pendiente), datos fiscales del cliente, relación detallada de <strong>repuestos</strong> asignados, importe total y la barra de herramientas inferior con las opciones operativas de "Histórico" y "Comprobante".
+          Muestra la vista completa de la <strong>Nota de Pedido</strong> registrada con su número correlativo en la cabecera, los indicadores de estado (<em>Pendiente</em>, <em>Editable</em> y etapa de <em>Aprobación de ventas</em>), los datos del cliente, la forma de cobro, los <strong>almacenes</strong> asignados, el desglose detallado de <strong>repuestos</strong> solicitados, el monto total y las opciones inferiores para consultar el <em>Histórico</em> o el <em>Comprobante</em>.
         </p>
 
-        <!-- Mockup Centrado: Detalle de la NP Grabada -->
-        <div class="mobile-showcase" style="margin: 0 auto 16px;">
+        <!-- Mockup Centrado: Detalle de la Nota de Pedido Grabada -->
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
           <div class="mobile-mockup-frame">
-              <img src="img/3.7d-detalle-nota-pedido-grabada.png" alt="Pantalla completa de detalle de la orden con badges y acciones" class="mobile-sharp-img"> 
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 272.png" alt="Detalle completo de la Nota de Pedido grabada con estados y opciones de gestión" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Pantalla completa de detalle de la orden con datos de cabecera y acciones de gestión</span>
+          <span class="mobile-caption">Vista completa de la Nota de Pedido grabada con estados y opciones de consulta</span>
         </div>
       </section>
 
       <!-- Sección 5: Histórico de Estados y Línea de Tiempo -->
       <section class="section-block">
-        <h2 class="section-title">5. Histórico de estados y línea de tiempo</h2>
+        <h2 class="section-title">5. Histórico de Estados y Línea de Tiempo</h2>
         <p class="section-subtext">
-          Al pulsar la acción "Histórico", se despliega una línea de tiempo vertical cronológica que expone en tiempo real las etapas de aprobaciones y despacho: Aprobación de Ventas, Aprobación de Despacho, Aprobación de Cobranza, Impresión de picking, Impresión de packing y Asignación de bultos en <strong>almacenes</strong>.
+          Al pulsar la <strong>opción</strong> <em>Histórico</em>, se despliega una línea de tiempo vertical cronológica que muestra en tiempo real el avance de la <strong>Nota de Pedido</strong> a través de cada etapa del flujo operativo: <em>Abrir</em>, <em>Aprobación de ventas</em>, <em>Aprobación de despacho</em>, <em>Aprobación de cobranza</em>, <em>Impresión de picking</em>, <em>Impresión de packing</em> y <em>Asignación de bultos</em> en <strong>almacenes</strong>.
         </p>
 
         <!-- Mockup Centrado: Línea de Tiempo de Histórico -->
-        <div class="mobile-showcase" style="margin: 0 auto 16px;">
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
           <div class="mobile-mockup-frame">
-              <img src="img/3.7e-historico-estados-timeline.png" alt="Línea de tiempo cronológica con trazabilidad de aprobaciones y despacho" class="mobile-sharp-img">
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 275.png" alt="Línea de tiempo cronológica con el histórico de estados de la Nota de Pedido" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Línea de tiempo con trazabilidad del circuito de aprobaciones y despacho</span>
+          <span class="mobile-caption">Opción histórico</span>
+        </div>
+
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
+          <div class="mobile-mockup-frame">
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 273.png" alt="Línea de tiempo cronológica con el histórico de estados de la Nota de Pedido" class="mobile-sharp-img">
+          </div>
+          <span class="mobile-caption">Línea de tiempo con el seguimiento de aprobaciones y despacho en almacenes</span>
         </div>
       </section>
 
       <!-- Sección 6: Comprobante en Formato PDF y Vista de Impresión -->
       <section class="section-block">
-        <h2 class="section-title">6. Comprobante en formato PDF y vista de impresión</h2>
+        <h2 class="section-title">6. Comprobante en Formato PDF y Vista de Impresión</h2>
         <p class="section-subtext">
-          Al pulsar la acción "Comprobante", el sistema genera un documento imprimible formal en formato 100% A4 con desglose tributario completo, membrete oficial corporativo de DSI SAC y renderizado optimizado para impresión térmica o distribución digital inmediata.
+          Al pulsar la <strong>opción</strong> <em>Comprobante</em>, el sistema genera el documento imprimible formal de la <strong>Nota de Pedido</strong> en formato ISO A4 con el detalle de los <strong>repuestos</strong> y el desglose tributario completo (Subtotal, IGV y Total consolidado), optimizado para impresión térmica o láser, o para compartirlo de inmediato en PDF.
         </p>
 
-        <!-- Mockup Centrado: Vista de Comprobante PDF -->
-        <div class="mobile-showcase" style="margin: 0 auto 16px;">
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+  
+        <!-- Mockup 1 -->
+        <div class="mobile-showcase" style="margin: 0 auto;">
           <div class="mobile-mockup-frame">
-              <img src="img/3.7f-comprobante-pdf-a4.png" alt="Vista de documento formal y comprobante en formato PDF" class="mobile-sharp-img">
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 276.png" alt="Vista previa de impresión y comprobante de Nota de Pedido en formato PDF" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Vista previa de comprobante oficial en formato PDF para impresión o envío</span>
+          <span class="mobile-caption">Opción comprobante</span>
         </div>
+
+        <!-- Mockup 2 -->
+        <div class="mobile-showcase" style="margin: 0 auto;">
+          <div class="mobile-mockup-frame">
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 274.png" alt="Vista previa de impresión y comprobante de Nota de Pedido en formato PDF" class="mobile-sharp-img">
+          </div>
+          <span class="mobile-caption">Vista previa del comprobante de Nota de Pedido en formato PDF (ISO A4)</span>
+        </div>
+
+      </div>
       </section>
 
 <!-- Ficha Técnica de Controles -->

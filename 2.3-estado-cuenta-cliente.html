@@ -150,87 +150,119 @@
         </div>
       </div>
 
-      <!-- Sección 1: Consulta por Detalle Cliente y Reconexión -->
+      <!-- Sección 1: Consulta del estado de cuenta de los clientes -->
       <section class="section-block">
-        <h2 class="section-title">1. Consulta por detalle cliente y reconexión</h2>
+        <h2 class="section-title">1. Consulta del estado de cuenta de los clientes</h2>
         <p class="section-subtext">
-          Permite inspeccionar a nivel granular la composición del <strong>saldo por cobrar</strong> vencido y corriente filtrando <strong>a demanda</strong> por Razón Social o documento de identidad tributario (RUC). En caso de intermitencia de red en zonas o <strong>almacenes</strong> con baja cobertura de datos, el <strong>asesor comercial en campo</strong> cuenta con la rutina de reconexión asistida para restablecer el enlace con el servidor central mediante la <strong>opción</strong> interactiva "Reintentar".
+          Para acceder al módulo desde el menú lateral desplegable (sección <em>Créditos y Finanzas</em>, <strong>opción</strong> <em>Estado de Cuenta</em>), la vista <strong>Detalle Cliente</strong> despliega las tarjetas individuales de cartera con su razón social, RUC, ubigeo, <strong>asesor comercial</strong> asignado, comprobante pendiente, fechas de emisión y vencimiento, condición de cobro, días vencidos y el <strong>saldo por cobrar</strong> total, permitiendo buscar <strong>a demanda</strong> por cliente o RUC y pulsar sobre cualquier tarjeta (o en la <strong>opción</strong> <em>Pago x Doc</em>) para abrir la ventana inferior <strong>Pago por Documento</strong> con la dirección fiscal, el desglose del comprobante, el historial de pagos aplicados y el acceso directo al documento en PDF[cite: 13].
         </p>
 
-        <!-- Mockup Centrado para Detalle Cliente y Reconexión -->
-        <div class="mobile-showcase">
-          <div class="mobile-mockup-frame">
-            <div class="img-placeholder">
-              <span class="placeholder-icon">📱</span>
-              <span class="placeholder-title">Detalle Cliente y Estado</span>
-              <span class="placeholder-caption">Pantalla de detalle de cartera y reconexión en campo</span>
-              <!-- <img src="img/2.3a-detalle-cliente.png" alt="Pantalla de detalle de cartera y reconexión" class="mobile-sharp-img"> -->
+        <!-- Galería de 3 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr); align-items: start; margin-bottom: 16px;">
+          
+          <!-- Pantalla 1: Acceso desde el menú lateral -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 241.png" alt="Acceso desde el menú lateral" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Acceso desde el menú lateral</span>
           </div>
-          <span class="mobile-caption">Detalle de cartera y reconexión asistida en campo</span>
+
+          <!-- Pantalla 2: Tarjetas de detalle por cliente -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 242.png" alt="Tarjetas de detalle por cliente" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Tarjetas de detalle por cliente</span>
+          </div>
+
+          <!-- Pantalla 3: Detalle de pagos por documento -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 243.png" alt="Detalle de pagos por documento" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Detalle de pagos por documento</span>
+          </div>
+
         </div>
       </section>
 
       <!-- Sección 2: Resumen de Cartera (Por Documento y Por Vencimiento) -->
       <section class="section-block">
-        <h2 class="section-title">2. Resumen de cartera (por documento y por vencimiento)</h2>
+        <h2 class="section-title">2. Resumen de Cartera (Por Documento y Por Vencimiento)</h2>
         <p class="section-subtext">
-          La vista consolidada agrupa el compromiso comercial bajo dos modalidades operativas: Por Documento (totalizando facturas comerciales, boletas de venta electrónica y notas de débito pendientes) y Por Vencimiento, estructurando el <strong>saldo por cobrar</strong> en horizontes de exigibilidad: tramo corriente no vencido, 1 a 30 días, 31 a 60 días, y más de 60 días para evaluar el <strong>límite de crédito</strong> y ejecutar acciones prioritarias de cobranza.
+          Esta vista agrupa el <strong>saldo por cobrar</strong> total de tus clientes en dos pestañas: <strong>Por Documento</strong>, que suma los montos pendientes según el tipo de comprobante (facturas, boletas, notas de crédito/débito, anticipos y letras), y <strong>Por Vencimiento</strong>, que organiza la cartera según el estado de sus plazos (clientes por vencer y rangos de días vencidos: de 0 a 30, 30 a 60, 60 a 90 y más) para ayudarte a priorizar tus gestiones de cobranza[cite: 14, 15].
         </p>
 
-        <!-- Indicadores de Cartera en Cuadrícula -->
-        <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 24px;">
-          <div class="feature-card">
-            <h3>CARTERA CORRIENTE</h3>
-            <p style="font-size: 18px; font-weight: 700; color: var(--color-primary); margin: 6px 0;">S/ 48,250.00</p>
-            <p>Sin días de retraso</p>
-          </div>
-
-          <div class="feature-card">
-            <h3>VENCIDO 1-30 DÍAS</h3>
-            <p style="font-size: 18px; font-weight: 700; color: var(--color-warning); margin: 6px 0;">S/ 12,410.50</p>
-            <p>Gestión preventiva</p>
-          </div>
-
-          <div class="feature-card">
-            <h3>CRÍTICO (+60 DÍAS)</h3>
-            <p style="font-size: 18px; font-weight: 700; color: #DC2626; margin: 6px 0;">S/ 3,180.00</p>
-            <p>Bloqueo comercial activo</p>
-          </div>
-        </div>
-
-        <!-- Mockup Centrado para Resumen de Cartera -->
-        <div class="mobile-showcase">
-          <div class="mobile-mockup-frame">
-            <div class="img-placeholder">
-              <span class="placeholder-icon">📊</span>
-              <span class="placeholder-title">Resumen de Cartera y Vencimientos</span>
-              <span class="placeholder-caption">Vista ejecutiva de consolidado y tramos de vencimiento</span>
-              <!-- <img src="img/2.3b-resumen-cartera.png" alt="Vista ejecutiva de consolidado y tramos de vencimiento" class="mobile-sharp-img"> -->
+        <!-- Galería de 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 16px;">
+          
+          <!-- Pantalla 1: Resumen Por Documento -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 247.png" alt="Resumen consolidado Por Documento" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Vista consolidada por tipo de documento</span>
           </div>
-          <span class="mobile-caption">Vista ejecutiva de consolidado y tramos de vencimiento</span>
+
+          <!-- Pantalla 2: Resumen Por Vencimiento -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 248.png" alt="Resumen consolidado Por Vencimiento" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Vista consolidada por tramos de vencimiento</span>
+          </div>
+
         </div>
       </section>
 
       <!-- Sección 3: Filtros Avanzados (Ubigeo y Asesor Comercial) -->
       <section class="section-block">
-        <h2 class="section-title">3. Filtros avanzados (ubigeo y asesor comercial)</h2>
+        <h2 class="section-title">3. Filtros Avanzados (Ubigeo y Asesor Comercial)</h2>
         <p class="section-subtext">
-          Para supervisores de créditos o directivos zonales con carteras ampliadas, la consola de filtrado geográfico segmenta la masa de <strong>saldo por cobrar</strong> por nomenclatura territorial estándar nacional (Departamento, Provincia y Distrito), acotando simultáneamente el conjunto de datos <strong>a demanda</strong> por el código interno del <strong>asesor comercial</strong> asociado a cada cuenta.
+          Si necesitas revisar una zona o cartera específica, pulsa la <strong>opción</strong> <em>Filtros</em> para segmentar el <strong>saldo por cobrar</strong> de tus clientes. Al seleccionar <strong>Ubigeo</strong>, el sistema te permite elegir de forma escalonada el <strong>Departamento, Provincia y Distrito</strong>, y puedes combinarlo con el filtro de <strong>Asesor comercial</strong> para ver únicamente los resultados de una cuenta o territorio determinado <strong>a demanda</strong>, aplicando el mismo criterio en la pestaña de <em>Resumen</em>.
         </p>
 
-        <!-- Mockup Centrado para Filtros -->
-        <div class="mobile-showcase">
-          <div class="mobile-mockup-frame">
-            <div class="img-placeholder">
-              <span class="placeholder-icon">🗺️</span>
-              <span class="placeholder-title">Panel de Filtros Ubigeo y Asesor Comercial</span>
-              <span class="placeholder-caption">Ventana modal de filtros por territorio y cartera comercial</span>
-              <!-- <img src="img/2.3c-panel-filtros-ubigeo.png" alt="Ventana modal de filtros por territorio y cartera" class="mobile-sharp-img"> -->
+        <!-- FILA SUPERIOR: 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 24px;">
+          
+          <!-- Pantalla 1: Acceso a Filtros -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 246.png" alt="Acceso a la opción Filtros" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Acceso desde la opción Filtros</span>
           </div>
-          <span class="mobile-caption">Ventana modal de filtros por territorio y cartera comercial</span>
+
+          <!-- Pantalla 2: Panel de ubicación y asesor comercial -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 249.png" alt="Panel de filtros de Ubigeo y Asesor comercial" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Panel de selección de Ubigeo y Asesor comercial</span>
+          </div>
+
+        </div>
+
+        <!-- FILA INFERIOR: 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 3: Criterios aplicados -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 250.png" alt="Selección de criterios y opción Aplicar filtros" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Selección de criterios y opción Aplicar filtros</span>
+          </div>
+
+          <!-- Pantalla 4: Resultados filtrados -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 251.png" alt="Resultados filtrados en el Estado de Cuenta" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Listado segmentado con los filtros activos</span>
+          </div>
+
         </div>
       </section>
 
@@ -238,20 +270,49 @@
       <section class="section-block">
         <h2 class="section-title">4. Exportación a Excel y PDF</h2>
         <p class="section-subtext">
-          Los datos del estado de cuenta pueden transferirse de manera directa a dispositivos externos o compartirse mediante correo institucional y mensajería corporativa. La exportación a .xlsx incluye tablas de cálculo sin formato restrictivo para conciliación contable, mientras que el formato PDF genera una plantilla con membrete corporativo, resumen de cuenta y desglose detallado de documentos.
+          Puedes descargar o compartir el estado de cuenta directamente desde tu celular mediante correo o mensajería. Al pulsar la <strong>opción</strong> verde (<em>Exportar a Excel</em>), obtienes una hoja de cálculo editable con el detalle del <strong>saldo por cobrar</strong> de tus clientes; mientras que al pulsar la <strong>opción</strong> roja (<em>Exportar a PDF</em>), se genera un documento listo para imprimir o enviar con el resumen de cuenta y sus comprobantes pendientes.
         </p>
 
-        <!-- Mockup Centrado para Exportación -->
-        <div class="mobile-showcase">
-          <div class="mobile-mockup-frame">
-            <div class="img-placeholder">
-              <span class="placeholder-icon">📑</span>
-              <span class="placeholder-title">Exportación Excel y PDF</span>
-              <span class="placeholder-caption">Reportes descargables y vista de impresión de estado de cuenta</span>
-              <!-- <img src="img/2.3d-reportes-exportacion.png" alt="Reportes descargables y vista de impresión" class="mobile-sharp-img"> -->
+        <!-- FILA SUPERIOR: Exportación a Excel (2 pantallas lado a lado) -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 24px;">
+          
+          <!-- Pantalla 1: Opción Exportar a Excel -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 252.png" alt="Opción Exportar a Excel en la cabecera" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Selección de la opción verde Exportar a Excel</span>
           </div>
-          <span class="mobile-caption">Reportes descargables y vista de impresión de estado de cuenta</span>
+
+          <!-- Pantalla 2: Vista previa de hoja de cálculo -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 253.png" alt="Hoja de cálculo exportada en Excel" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Hoja de cálculo editable con el detalle de cartera</span>
+          </div>
+
+        </div>
+
+        <!-- FILA INFERIOR: Exportación a PDF (2 pantallas lado a lado) -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 3: Opción Exportar a PDF -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 254.png" alt="Opción Exportar a PDF en la cabecera" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Selección de la opción roja Exportar a PDF</span>
+          </div>
+
+          <!-- Pantalla 4: Vista previa de impresión en PDF -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/2-CONSULTAS-COMERCIALES/2.3-ESTADO-CUENTA-CLIENTE/image 255.png" alt="Documento generado en formato PDF listo para imprimir" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Vista de impresión del documento formal en PDF</span>
+          </div>
+
         </div>
       </section>
 

@@ -152,64 +152,62 @@
 
       <!-- Sección 1: Barra de Búsqueda y Pestañas de Estado -->
       <section class="section-block">
-        <h2 class="section-title">1. Barra de búsqueda y pestañas de estado</h2>
+        <h2 class="section-title">1. Barra de Búsqueda y Pestañas de Estado</h2>
         <p class="section-subtext">
-          Detalla la barra de búsqueda reactiva en la cabecera que filtra por razón social o correlativo institucional de orden (excluyendo documentos tributarios DNI/RUC), combinada con el control segmentado de pestañas superiores para alternar al instante entre pedidos <strong>Pendientes</strong> y pedidos <strong>Finalizadas</strong>.
+          En la parte superior de la pantalla cuentas con una barra de búsqueda <strong>a demanda</strong> para ubicar rápidamente cualquier <strong>Nota de Pedido</strong> ingresando la razón social del cliente o el número correlativo del documento, acompañada de dos pestañas que permiten alternar al instante entre las órdenes <strong>Pendientes</strong> y las <strong>Finalizadas</strong>[cite: 14].
         </p>
 
         <!-- Mockup Centrado: 1 imagen -->
-        <div class="mobile-showcase" style="margin: 0 auto 16px;">
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
           <div class="mobile-mockup-frame">
-            <div class="img-placeholder">
-              <span class="placeholder-icon">🔍</span>
-              <span class="placeholder-title">Buscador y Pestañas</span>
-              <span class="placeholder-caption">Buscador superior y pestañas de estado</span>
-              <!-- <img src="img/3.8a-buscador-pestanas-estado.png" alt="Cabecera con barra de búsqueda indexada y segmentación de estados" class="mobile-sharp-img"> -->
-            </div>
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.8-LISTADO/image 264.png" alt="Cabecera con barra de búsqueda y pestañas de estado Pendientes y Finalizadas" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Cabecera con barra de búsqueda indexada y segmentación de estados</span>
+          <span class="mobile-caption">Cabecera con buscador por cliente o correlativo y pestañas de estado</span>
         </div>
       </section>
 
       <!-- Sección 2: Tarjeta de Orden y Opción de Historial Rápido (Reloj) -->
       <section class="section-block">
-        <h2 class="section-title">2. Tarjeta de orden y opción de historial rápido (reloj)</h2>
+        <h2 class="section-title">2. Tarjeta de Orden y Opción de Historial Rápido (Reloj)</h2>
         <p class="section-subtext">
-          Explica los campos de datos de la tarjeta de pedido, semáforos de aprobación (Ventas, Despacho, Cobranza) y el icono circular con flecha de reloj (🕓) que despliega la ventana flotante de auditoría rápida ("Ver historial rápido") con fechas y transiciones sin abrir el detalle completo.
+          Cada tarjeta muestra los datos principales de la <strong>Nota de Pedido</strong> (número correlativo, estado general, cliente, RUC, fecha, forma de cobro, <strong>asesor comercial</strong> y monto total) junto con los indicadores de aprobación (<em>Ventas</em>, <em>Despacho</em> y <em>Cobranza</em>). Al pulsar la <strong>opción</strong> circular con icono de reloj (<em>Ver historial rápido</em>), se despliega una ventana inferior con el resumen de las aprobaciones realizadas, su fecha, hora y usuario responsable, además de un acceso directo para ver el historial completo sin necesidad de abrir toda la orden.
         </p>
 
-        <!-- Mockup Centrado: 1 imagen -->
-        <div class="mobile-showcase" style="margin: 0 auto 16px;">
-          <div class="mobile-mockup-frame">
-            <div class="img-placeholder">
-              <span class="placeholder-icon">🕓</span>
-              <span class="placeholder-title">Historial Rápido</span>
-              <span class="placeholder-caption">Tarjeta de pedido con icono de historial rápido</span>
-              <!-- <img src="img/3.8b-tarjeta-historial-rapido.png" alt="Tarjeta de Nota de Pedido con acceso directo a auditoría rápida" class="mobile-sharp-img"> -->
+        <!-- Galería de 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 1: Tarjeta con opción de Historial Rápido -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.8-LISTADO/image 265.png" alt="Tarjeta de Nota de Pedido con acceso a Ver historial rápido" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Tarjeta de Nota de Pedido con acceso a Ver historial rápido</span>
           </div>
-          <span class="mobile-caption">Tarjeta de Nota de Pedido con acceso directo a auditoría rápida</span>
+
+          <!-- Pantalla 2: Ventana inferior de Historial Rápido -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.8-LISTADO/image 266.png" alt="Ventana emergente con el resumen del historial rápido" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Ventana emergente con el detalle de aprobaciones y opción Ver Historial Completo</span>
+          </div>
+
         </div>
       </section>
 
       <!-- Sección 3: Acciones de Gestión en Tarjeta -->
       <section class="section-block">
-        <h2 class="section-title">3. Acciones de gestión en tarjeta</h2>
+        <h2 class="section-title">3. Acciones de Gestión en Tarjeta</h2>
         <p class="section-subtext">
-          Especifica los comandos contextuales disponibles en el pie de cada tarjeta según su estado operativo: <strong>Ver Detalle</strong> para consultar el desglose íntegro y comprobante, <strong>Abrir NP</strong> para desbloquear órdenes aprobadas por ventas en caso de ajustes comerciales, y <strong>Aprob. Despacho</strong> para derivar la orden a los <strong>almacenes</strong> centrales.
+          En la parte inferior de cada tarjeta dispones de accesos rápidos según el estado de la <strong>Nota de Pedido</strong>: la <strong>opción</strong> <em>Ver Detalle</em> permite revisar toda la información de la orden y su comprobante; la <strong>opción</strong> <em>Abrir</em> desbloquea una <strong>Nota de Pedido</strong> aprobada por ventas si necesitas realizar modificaciones; y la <strong>opción</strong> <em>Aprob. Despacho</em> envía la orden directamente hacia los <strong>almacenes</strong> para continuar con su atención.
         </p>
 
         <!-- Mockup Centrado: 1 imagen -->
-        <div class="mobile-showcase" style="margin: 0 auto 16px;">
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
           <div class="mobile-mockup-frame">
-            <div class="img-placeholder">
-              <span class="placeholder-icon">🔘</span>
-              <span class="placeholder-title">Acciones de Gestión</span>
-              <span class="placeholder-caption">Ver Detalle, Abrir NP y Aprob. Despacho</span>
-              <!-- <img src="img/3.8c-acciones-gestion-tarjeta.png" alt="Botonera contextual de gestión y derivación operativa" class="mobile-sharp-img"> -->
-            </div>
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.8-LISTADO/image 267.png" alt="Opciones inferiores de gestión en la tarjeta de Nota de Pedido" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Botonera contextual de gestión y derivación operativa</span>
+          <span class="mobile-caption">Opciones contextuales de gestión y envío hacia almacenes</span>
         </div>
       </section>
 
