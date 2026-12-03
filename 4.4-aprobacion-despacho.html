@@ -89,7 +89,7 @@
             <li><a href="3.3-registro-cliente-nuevo.html">3.3 Registro rápido de cliente nuevo</a></li>
             <li><a href="3.4-tarjetas-repuestos.html">3.4 Paso 2: Tarjetas de Repuestos y Selección de Cantidades</a></li>
             <li><a href="3.5-forma-cobro.html">3.5 Paso 3: Selección de Forma de Cobro</a></li>
-            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección del Tipo de Entrega</a></li>
+            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección de Tipo de Despacho</a></li>
             <li><a href="3.7-opciones-grabado.html">3.7 Paso 5: Opciones de Grabado</a></li>
             <li><a href="3.8-listado-consultas.html">3.8 Listado y consultas de Notas de Pedido a demanda</a></li>
           </ul>
@@ -266,95 +266,6 @@
             <span class="mobile-caption">Nota de Pedido aprobada en despacho</span>
           </div>
 
-        </div>
-      </section>
-
-      <!-- Tabla de Datos Técnicos (Sin columnas ni badges numéricos) -->
-      <section class="section-block">
-        <h2 class="section-title">Ficha técnica de controles</h2>
-        <p class="section-subtext">
-          Detalle funcional de los campos y opciones disponibles durante la Aprobación de Despacho según la forma de cobro.
-        </p>
-
-        <div class="table-container">
-          <table class="tech-table">
-            <thead>
-              <tr>
-                <th>Control / Elemento</th>
-                <th>Tipo de Componente</th>
-                <th>Estado</th>
-                <th>Descripción Funcional</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="col-highlight">Opción Aprob. Despacho (en tarjeta)</td>
-                <td>Opción contorneada con icono</td>
-                <td>Activo</td>
-                <td>Abre la pantalla de Aprobación de Despacho de la Nota de Pedido seleccionada.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Indicador Forma de Cobro</td>
-                <td>Etiqueta informativa</td>
-                <td>Lectura</td>
-                <td>Muestra la condición de pago de la orden (Crédito, Contado, Depósito o Letra) que define los campos requeridos.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Pestañas Datos de letras / Estado de cuenta</td>
-                <td>Control de pestañas</td>
-                <td>Condicional (Letra)</td>
-                <td>Permite alternar entre el registro de letras y la consulta del saldo por cobrar del cliente.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Selector Banco</td>
-                <td>Lista desplegable</td>
-                <td>Obligatorio (Depósito / Letra)</td>
-                <td>Permite elegir la entidad financiera asociada al depósito bancario o a la gestión de letras.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Campo N° de Operación</td>
-                <td>Campo de texto / numérico</td>
-                <td>Obligatorio (Depósito)</td>
-                <td>Registra el código de operación del comprobante bancario antes de autorizar el despacho.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Campo Cantidad de Letras</td>
-                <td>Campo numérico</td>
-                <td>Obligatorio (Letra)</td>
-                <td>Define en cuántas cuotas o letras se dividirá el importe total de la Nota de Pedido.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Campo Primer Vencimiento</td>
-                <td>Selector de fecha</td>
-                <td>Obligatorio (Letra)</td>
-                <td>Establece la fecha de vencimiento de la primera letra.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Campo Días entre Vencimientos</td>
-                <td>Campo numérico</td>
-                <td>Obligatorio (Letra)</td>
-                <td>Define cada cuántos días vencerán las siguientes letras (30 días por defecto).</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Opción Generar Cronograma</td>
-                <td>Opción secundaria con icono</td>
-                <td>Activo (Letra)</td>
-                <td>Calcula automáticamente las fechas y montos de cada letra antes de confirmar.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Campo Comentario</td>
-                <td>Área de texto</td>
-                <td>Opcional</td>
-                <td>Permite añadir observaciones internas para el área de despacho o almacenes.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Opción Confirmar Aprobación de Despacho</td>
-                <td>Opción primaria azul</td>
-                <td>Activo</td>
-                <td>Valida los datos ingresados y abre el mensaje de confirmación final (Sí, Aprobar) hacia DSI-NET ERP[cite: 16].</td>
-              </tr>
-            </tbody>
-          </table>
         </div>
       </section>
 

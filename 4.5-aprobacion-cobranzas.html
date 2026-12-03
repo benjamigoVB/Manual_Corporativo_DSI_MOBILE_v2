@@ -89,7 +89,7 @@
             <li><a href="3.3-registro-cliente-nuevo.html">3.3 Registro rápido de cliente nuevo</a></li>
             <li><a href="3.4-tarjetas-repuestos.html">3.4 Paso 2: Tarjetas de Repuestos y Selección de Cantidades</a></li>
             <li><a href="3.5-forma-cobro.html">3.5 Paso 3: Selección de Forma de Cobro</a></li>
-            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección del Tipo de Entrega</a></li>
+            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección de Tipo de Despacho</a></li>
             <li><a href="3.7-opciones-grabado.html">3.7 Paso 5: Opciones de Grabado</a></li>
             <li><a href="3.8-listado-consultas.html">3.8 Listado y consultas de Notas de Pedido a demanda</a></li>
           </ul>
@@ -163,47 +163,6 @@
             <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.5-APROBACION-COBRANZAS/image 299.png" alt="Tarjeta de Nota de Pedido con etiqueta verde Cobranza aprobada" class="mobile-sharp-img">
           </div>
           <span class="mobile-caption">Etiqueta verde Cobranza activada en la tarjeta de la Nota de Pedido</span>
-        </div>
-      </section>
-
-      <!-- Tabla de Datos Técnicos (Sin columnas ni badges numéricos) -->
-      <section class="section-block">
-        <h2 class="section-title">Ficha técnica de controles</h2>
-        <p class="section-subtext">
-          Detalle de los estados y validaciones que aplica el sistema durante la aprobación de cobranzas.
-        </p>
-
-        <div class="table-container">
-          <table class="tech-table">
-            <thead>
-              <tr>
-                <th>Control / Elemento</th>
-                <th>Tipo de Componente</th>
-                <th>Estado</th>
-                <th>Descripción Funcional</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="col-highlight">Validación de Cobranzas (Automática)</td>
-                <td>Validación automática del sistema</td>
-                <td>Activo (Etiqueta verde)</td>
-                <td>Aprueba de inmediato la Nota de Pedido cuando es al contado o si el cliente tiene límite de crédito disponible y sin comprobantes vencidos.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Validación de Cobranzas (Manual)</td>
-                <td>Autorización financiera</td>
-                <td>Condicional</td>
-                <td>Se solicita cuando el cliente no tiene límite de crédito disponible o presenta saldo por cobrar vencido pendiente de regularización.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Indicador COBRANZA (en tarjeta)</td>
-                <td>Etiqueta visual de estado</td>
-                <td>Dinámico</td>
-                <td>Se muestra en color verde cuando la Nota de Pedido cuenta con la conformidad financiera en DSI-NET ERP.</td>
-              </tr>
-            </tbody>
-          </table>
         </div>
       </section>
 

@@ -89,7 +89,7 @@
             <li><a href="3.3-registro-cliente-nuevo.html">3.3 Registro rápido de cliente nuevo</a></li>
             <li><a href="3.4-tarjetas-repuestos.html">3.4 Paso 2: Tarjetas de Repuestos y Selección de Cantidades</a></li>
             <li><a href="3.5-forma-cobro.html">3.5 Paso 3: Selección de Forma de Cobro</a></li>
-            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección del Tipo de Entrega</a></li>
+            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección de Tipo de Despacho</a></li>
             <li><a href="3.7-opciones-grabado.html">3.7 Paso 5: Opciones de Grabado</a></li>
             <li><a href="3.8-listado-consultas.html">3.8 Listado y consultas de Notas de Pedido a demanda</a></li>
           </ul>
@@ -258,77 +258,6 @@
             <span class="mobile-caption">Tarjeta actualizada en estado Abierta</span>
           </div>
 
-        </div>
-      </section>
-
-      <!-- Tabla de Datos Técnicos (Sin columnas ni badges numéricos) -->
-      <section class="section-block">
-        <h2 class="section-title">Ficha técnica de controles</h2>
-        <p class="section-subtext">
-          Detalle funcional de los elementos disponibles durante la aprobación comercial y la reapertura de la Nota de Pedido.
-        </p>
-
-        <div class="table-container">
-          <table class="tech-table">
-            <thead>
-              <tr>
-                <th>Control / Elemento</th>
-                <th>Tipo de Componente</th>
-                <th>Estado</th>
-                <th>Descripción Funcional</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="col-highlight">Opción Aprobar Ventas</td>
-                <td>Opción primaria azul</td>
-                <td>Activo</td>
-                <td>Abre el cuadro de diálogo de confirmación para autorizar comercialmente la Nota de Pedido.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Campo Nota del Pedido</td>
-                <td>Área de texto</td>
-                <td>Opcional</td>
-                <td>Permite confirmar o modificar las observaciones comerciales de la orden (hasta 254 caracteres).</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Opción Sí, Aprobar</td>
-                <td>Opción de confirmación</td>
-                <td>Activo</td>
-                <td>Registra la aprobación en DSI-NET ERP, cambia el indicador VENTAS a verde y habilita la opción Abrir.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Indicador VENTAS (en tarjeta)</td>
-                <td>Indicador visual de estado</td>
-                <td>Dinámico</td>
-                <td>Se ilumina en verde al aprobar ventas y retorna a gris si la Nota de Pedido es reabierta.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Opción Abrir</td>
-                <td>Opción secundaria contorneada</td>
-                <td>Activo</td>
-                <td>Solicita la reapertura de una Nota de Pedido aprobada por ventas para efectuar modificaciones.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Diálogo ¿Abrir Nota de Pedido?</td>
-                <td>Ventana de advertencia</td>
-                <td>Condicional</td>
-                <td>Advierte que se anulará la aprobación de ventas vigente y solicita confirmación mediante Sí o No.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Flujo de Edición Reabierto</td>
-                <td>Lista de repuestos y resumen</td>
-                <td>Editable</td>
-                <td>Permite ajustar cantidades de repuestos, forma de cobro o entrega en almacenes y grabar las modificaciones.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Distintivo ABIERTA</td>
-                <td>Etiqueta de estado</td>
-                <td>Informativo</td>
-                <td>Indica en la bandeja y el detalle que la Nota de Pedido fue reabierta y requiere una nueva aprobación[cite: 16].</td>
-              </tr>
-            </tbody>
-          </table>
         </div>
       </section>
 
