@@ -137,7 +137,7 @@
       <!-- Encabezado de Página -->
       <h1 class="page-title">3.4 Paso 2: Tarjetas de repuestos y selección de cantidades</h1>
       <p class="lead-text">
-        Búsqueda de piezas, control de inventario en almacenes y selección de unidades para la Nota de Pedido.
+        Búsqueda de repuestos, verificación de stock en almacenes y selección de unidades para la Nota de Pedido.
       </p>
 
       <!-- Nota de Alerta: Regla de Negocio de Existencias Físicas -->
@@ -145,16 +145,16 @@
         <span class="warning-icon">⚠️</span>
         <div class="callout-content">
           <p>
-            <strong>Regla de Negocio: Restricción Estricta de Existencias Físicas:</strong> No se puede escoger más del stock disponible. El sistema valida en tiempo real los saldos físicos en los <strong>almacenes</strong> autorizados de la sucursal activa. Cualquier intento de incrementar la cantidad por encima del inventario en almacén bloqueará el selector incremental (+).
+            <strong>Regla de negocio — Límite de stock físico:</strong> No es posible seleccionar una cantidad mayor al stock disponible en los <strong>almacenes</strong> autorizados de la sucursal. Si intentas superar las unidades disponibles, el selector incremental (<strong>+</strong>) se bloqueará automáticamente.
           </p>
         </div>
       </div>
 
       <!-- Sección 1: Barra de Carrito y Búsqueda de Repuestos -->
       <section class="section-block">
-        <h2 class="section-title">Barra de carrito y búsqueda de repuestos</h2>
+        <h2 class="section-title">1. Barra de carrito y búsqueda de repuestos</h2>
         <p class="section-subtext">
-          En la parte superior de la pantalla se ubica la barra fija de resumen de orden comercial que consolida en tiempo real la cantidad de <strong>repuestos</strong> acumulados y el importe total valorizado en moneda nacional (S/.). Inmediatamente abajo, el buscador con autocompletado y reconocimiento predictivo permite ubicar cualquier repuesto del catálogo local digitando la descripción comercial, código ERP de pieza o compatibilidad vehicular sin recargar la pantalla.
+          En la parte superior se muestra la barra fija del carrito, que indica en tiempo real la cantidad de <strong>repuestos</strong> agregados y el monto total en soles (S/.). Debajo, el buscador permite localizar rápidamente cualquier pieza escribiendo su nombre o código.
         </p>
 
         <!-- Bloque de 3 capturas móviles lado a lado -->
@@ -173,7 +173,7 @@
             <div class="mobile-mockup-frame">
                 <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.4-PASO2/image 216.png" alt="Carrito de Nota de Pedido" class="mobile-sharp-img">
             </div>
-            <span class="mobile-caption">Carrito de Nota de Pedido</span>
+            <span class="mobile-caption">Barra superior de carrito</span>
           </div>
 
           <!-- Mockup 3: Barra de búsqueda -->
@@ -181,7 +181,7 @@
             <div class="mobile-mockup-frame">
                 <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.4-PASO2/image 217.png" alt="Barra de búsqueda" class="mobile-sharp-img">
             </div>
-            <span class="mobile-caption">Barra de búsqueda</span>
+            <span class="mobile-caption">Búsqueda por nombre o código</span>
           </div>
 
         </div>
@@ -191,10 +191,10 @@
       <section class="section-block">
         <h2 class="section-title">2. Tarjetas de repuestos y control de cantidades</h2>
         <p class="section-subtext">
-          Cada repuesto se presenta en una tarjeta técnica estructurada con fotografía miniatura del repuesto, denominación comercial oficial, código único de parte ERP, precio de lista vigente en soles (S/.) y la existencia física disponible en <strong>almacenes</strong>. En el extremo inferior derecho de cada tarjeta, el <strong>asesor comercial</strong> opera el selector incremental (– / +), el cual respeta obligatoriamente el límite máximo del stock físico registrado.
+          Cada tarjeta presenta la foto referencial del repuesto, su descripción, el código interno, el precio unitario en soles (S/.) y el stock disponible en <strong>almacenes</strong>. En la esquina inferior derecha, el <strong>asesor comercial</strong> utiliza los controles (<strong>– / +</strong>) para definir las unidades sin exceder el inventario disponible.
         </p>
         <p class="section-text" style="margin-bottom: 18px;">
-          Al presionar en la barra azul donde dice CARRITO podremos ver la lista de <strong>repuestos</strong> y sus cantidades que se están solicitando; también podemos agregar o quitar más repuestos o eliminar la cantidad ya escogida.
+          Al tocar la barra azul superior donde dice <em>CARRITO</em>, se despliega el detalle de todos los <strong>repuestos</strong> agregados hasta el momento, permitiendo aumentar, reducir o quitar unidades antes de continuar.
         </p>
 
         <!-- Bloque de 2 capturas móviles lado a lado -->
@@ -205,7 +205,7 @@
             <div class="mobile-mockup-frame">
                 <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.4-PASO2/image 218.png" alt="Datos del repuesto" class="mobile-sharp-img">
             </div>
-            <span class="mobile-caption">Datos del repuesto</span>
+            <span class="mobile-caption">Detalle de la tarjeta de repuesto</span>
           </div>
 
           <!-- Mockup 2: Resumen del carrito -->
@@ -213,7 +213,7 @@
             <div class="mobile-mockup-frame">
                 <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.4-PASO2/image 219.png" alt="Resumen del carrito" class="mobile-sharp-img">
             </div>
-            <span class="mobile-caption">Resumen del carrito</span>
+            <span class="mobile-caption">Resumen desplegable del carrito</span>
           </div>
         </div>
       </section>
@@ -222,7 +222,7 @@
       <section class="section-block">
         <h2 class="section-title">3. Validación y avance al siguiente paso</h2>
         <p class="section-subtext">
-          La barra inferior de navegación contiene la acción principal mediante la <strong>opción</strong> "Continuar". Para salvaguardar la coherencia transaccional del proceso de ventas, esta <strong>opción</strong> se mantiene en estado deshabilitado (fondo gris claro y sin respuesta a la interacción) mientras el carrito registre 0 unidades seleccionadas. En el momento en que se añade al menos un repuesto a la orden, la <strong>opción</strong> conmuta automáticamente a estado activo resaltado en azul.
+          En la parte inferior se encuentra la <strong>opción</strong> <em>Continuar</em>. Mientras no hayas agregado ningún repuesto (0 unidades en el carrito), esta <strong>opción</strong> permanece deshabilitada en color gris. En cuanto añades al menos un repuesto, se activa automáticamente en color azul para pasar a elegir la forma de cobro.
         </p>
 
         <!-- Mockup Centrado: 1 imagen -->
@@ -230,15 +230,15 @@
           <div class="mobile-mockup-frame">
               <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.4-PASO2/image 220.png" alt="Validación condicional de la opción de avance" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Validación condicional de la opción de avance según la presencia de repuestos en la orden activa</span>
+          <span class="mobile-caption">Activación de la opción Continuar al agregar repuestos</span>
         </div>
       </section>
 
-      <!-- Ficha Técnica de Controles (Sin columnas numéricas) -->
+      <!-- Ficha Técnica de Controles (3 Columnas) -->
       <section class="section-block">
         <h2 class="section-title">Ficha técnica de controles</h2>
         <p class="section-subtext">
-          Catálogo funcional de componentes y controles en el selector de repuestos y cantidades.
+          Resumen de los elementos disponibles durante la selección de repuestos y cantidades.
         </p>
 
         <div class="table-container">
@@ -246,7 +246,6 @@
             <thead>
               <tr>
                 <th>Control / Elemento</th>
-                <th>Tipo</th>
                 <th>Estado</th>
                 <th>Función Operativa</th>
               </tr>
@@ -254,33 +253,28 @@
             <tbody>
               <tr>
                 <td class="col-highlight">Barra de Carrito</td>
-                <td>Barra fija superior</td>
                 <td>Informativa</td>
-                <td>Muestra en tiempo real la cantidad de <strong>repuestos</strong> agregados y el monto total en S/.</td>
+                <td>Muestra la cantidad de <strong>repuestos</strong> agregados, el monto total en S/. y permite abrir el resumen del carrito.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Buscador de Repuestos</td>
-                <td>Campo de texto con lupa</td>
                 <td>Opcional</td>
-                <td>Permite filtrar <strong>repuestos</strong> ingresando su nombre, código o compatibilidad.</td>
+                <td>Permite filtrar <strong>repuestos</strong> a demanda escribiendo su nombre o código.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Tarjeta de Repuesto</td>
-                <td>Contenedor de datos</td>
                 <td>Interactivo</td>
-                <td>Presenta imagen, nombre, código, precio unitario y existencias físicas en <strong>almacenes</strong>.</td>
+                <td>Muestra imagen, descripción, código, precio unitario y stock disponible en <strong>almacenes</strong>.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Selector de Cantidad (-/+)</td>
-                <td>Control numérico incremental</td>
                 <td>Restringido al stock</td>
-                <td>Suma o resta unidades; no permite superar la cantidad indicada en Stock disp.</td>
+                <td>Aumenta o disminuye las unidades sin permitir superar el stock disponible.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Opción Continuar</td>
-                <td>Opción de acción primaria</td>
                 <td>Condicional</td>
-                <td>Bloqueado en gris con 0 unidades; se activa en azul cuando hay <strong>repuestos</strong> en el carrito para ir al Paso 3.</td>
+                <td>Permanece en gris con 0 unidades y se activa en azul al agregar <strong>repuestos</strong> para avanzar al Paso 3.</td>
               </tr>
             </tbody>
           </table>

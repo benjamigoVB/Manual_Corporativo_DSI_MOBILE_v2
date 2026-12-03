@@ -131,96 +131,141 @@
         <span class="sep">/</span>
         <a href="3.1-inicio-flujo.html">3. Nota de Pedido en Campo</a>
         <span class="sep">/</span>
-        <span class="current">3.5 Paso 3: Selección de Forma de Cobro</span>
+        <span class="current">3.6 Paso 4: Selección del Tipo de Entrega</span>
       </nav>
 
       <!-- Encabezado de Página -->
-      <h1 class="page-title">3.5 Paso 3: Selección de Forma de Cobro</h1>
+      <h1 class="page-title">3.6 Paso 4: Selección del Tipo de Entrega</h1>
       <p class="lead-text">
-        Definición de condiciones comerciales, validación crediticia y requisitos documentarios en Notas de Pedido.
+        Elección de la modalidad de despacho: entrega en el local del cliente, recojo en almacenes o envío por transportista.
       </p>
 
-      <!-- Nota descriptiva principal / Regla Comercial y Requisitos Documentarios -->
+      <!-- Nota informativa principal / Impacto Logístico ERP -->
       <div class="callout-box">
-        <span class="warning-icon">⚠️</span>
+        <span class="warning-icon">ℹ️</span>
         <div class="callout-content">
           <p>
-            <strong>Regla Comercial y Requisitos Documentarios:</strong> La selección de Crédito ejecuta validaciones en tiempo real sobre el <strong>límite de crédito</strong> disponible y ausencia de documentos vencidos en DSI-NET ERP. La <strong>opción</strong> Letra permite la emisión comercial inmediata, requiriendo el registro mandatorio del cronograma de cuotas y banco durante la fase de aprobación de despacho en <strong>almacenes</strong>.
+            <strong>Coordinación con almacenes:</strong> La modalidad de entrega elegida se sincroniza directamente con DSI-NET ERP para organizar las labores de <strong>picking</strong> y <strong>packing</strong> una vez que la <strong>Nota de Pedido</strong> cuente con las aprobaciones correspondientes.
           </p>
         </div>
       </div>
 
-      <!-- Resumen de Condiciones Comerciales en Tarjetas -->
-      <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 32px;">
-        <div class="feature-card">
-          <h3>VENTA CONTADO</h3>
-          <p style="font-weight: 600; color: var(--color-success); margin: 4px 0;">Paso Libre</p>
-          <p>Sin afectación de límite de crédito ni retención comercial.</p>
-        </div>
-
-        <div class="feature-card">
-          <h3>VENTA CRÉDITO</h3>
-          <p style="font-weight: 600; color: var(--color-primary); margin: 4px 0;">Validación ERP</p>
-          <p>Revisa saldo por cobrar vencido y línea de crédito disponible.</p>
-        </div>
-
-        <div class="feature-card">
-          <h3>VENTA LETRA</h3>
-          <p style="font-weight: 600; color: var(--color-warning); margin: 4px 0;">Despacho Condicionado</p>
-          <p>Cronograma bancario mandatorio en visado de almacenes.</p>
-        </div>
-      </div>
-
-      <!-- Sección 1: Selección de Forma de Cobro en la Nota de Pedido -->
+      <!-- Sección 1: Selección General del Tipo de Entrega -->
       <section class="section-block">
-        <h2 class="section-title">1. Selección de Forma de Cobro en la Nota de Pedido</h2>
+        <h2 class="section-title">1. Selección general del tipo de entrega</h2>
         <p class="section-subtext">
-          En este paso, el <strong>asesor comercial en campo</strong> revisa el resumen del <strong>límite de crédito</strong> disponible del cliente y selecciona la condición financiera de la venta entre las modalidades habilitadas (como <strong>Contado</strong>, <strong>Depósito</strong>, <strong>Crédito</strong>, <strong>Letra</strong> o <strong>Crédito 45</strong>). La <strong>opción</strong> <em>Contado</em> permite continuar con la <strong>Nota de Pedido</strong> sin aprobaciones adicionales; las modalidades a <em>Crédito</em> validan el saldo disponible y que no existan comprobantes vencidos antes de avanzar; y la <strong>opción</strong> <em>Letra</em> registra el acuerdo comercial para su posterior programación y gestión en <strong>almacenes</strong>.
+          En esta pantalla se muestran las tres alternativas disponibles para entregar la <strong>Nota de Pedido</strong>: <em>Local del Cliente</em>, <em>Recojo en Almacén</em> o <em>Entrega por Transportista</em>, permitiendo al <strong>asesor comercial</strong> elegir la que corresponda con un solo toque.
         </p>
 
-        <!-- Mockup Centrado: Interfaz Paso 3 -->
-        <div class="mobile-showcase" style="margin: 0 auto 32px;">
+        <!-- Mockup Centrado: Vista inicial de selección -->
+        <div class="mobile-showcase" style="margin: 0 auto 16px;">
           <div class="mobile-mockup-frame">
-            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.5-PASO3/image 259.png" alt="Selección de forma de cobro y resumen de crédito disponible" class="mobile-sharp-img">
+              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 221.png" alt="Vista inicial de selección del tipo de entrega" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Resumen de crédito disponible y selección de forma de cobro en campo</span>
+          <span class="mobile-caption">Vista inicial de selección del tipo de entrega</span>
         </div>
       </section>
 
-     <!-- Sección 2: Formulario de Letras en Aprobación de Despacho -->
+      <!-- Sección 2: Modalidad Local del Cliente y Selector de Direcciones -->
       <section class="section-block">
-        <h2 class="section-title">2. Formulario de letras en aprobación de despacho</h2>
+        <h2 class="section-title">2. Modalidad local del cliente y selector de direcciones</h2>
         <p class="section-subtext">
-          Las órdenes emitidas bajo la modalidad Letra ingresan al módulo de Aprobaciones y Almacén. Al momento de visar el despacho, el sistema despliega automáticamente una ventana modal obligatoria donde el encargado debe consignar: Nombre del Banco emisor, Cantidad de Letras, Fecha de Primer Vencimiento e Intervalo en días entre cuotas (por defecto 30 días). La <strong>opción</strong> "Generar Cronograma" calcula las fechas exactas previo a la salida de <strong>almacenes</strong>.
+          Al seleccionar <em>Local del Cliente</em>, al tocar el campo de dirección de despacho se despliega una lista en la parte inferior con todas las direcciones fiscales y sucursales registradas del cliente en DSI-NET ERP para elegir el punto de entrega exacto.
         </p>
 
         <!-- Bloque de 2 capturas móviles lado a lado -->
         <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); margin-bottom: 16px;">
           
-          <!-- Mockup 1: Formulario de forma de cobro -->
+          <!-- Mockup 1: Formulario de forma de cobro / Selección de Dirección -->
           <div class="mobile-showcase" style="margin: 0 auto;">
             <div class="mobile-mockup-frame">
-                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.5-PASO3/image 152.png" alt="Formulario de forma de cobro" class="mobile-sharp-img"> 
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 222.png" alt="Selección de modalidad Local del Cliente" class="mobile-sharp-img"> 
             </div>
-            <span class="mobile-caption">Formulario de forma de cobro</span>
+            <span class="mobile-caption">Selección de entrega en el local del cliente</span>
           </div>
 
-          <!-- Mockup 2: Formulario completado -->
+          <!-- Mockup 2: Formulario completado / Desplegable inferior abierto -->
           <div class="mobile-showcase" style="margin: 0 auto;">
             <div class="mobile-mockup-frame">
-                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.5-PASO3/image 154.png" alt="Formulario completado" class="mobile-sharp-img"> 
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 223.png" alt="Desplegable con direcciones registradas del cliente" class="mobile-sharp-img">
             </div>
-            <span class="mobile-caption">Formulario completado</span>
+            <span class="mobile-caption">Desplegable inferior con las direcciones del cliente</span>
           </div>
 
         </div>
       </section>
 
-      <!-- Ficha Técnica de Controles -->
+      <!-- Sección 3: Modalidad Recojo en Almacén -->
+      <section class="section-block">
+        <h2 class="section-title">3. Modalidad recojo en almacén</h2>
+        <p class="section-subtext">
+          Permite registrar que los <strong>repuestos</strong> serán retirados directamente en el mostrador de nuestros <strong>almacenes</strong> por el cliente o por el <strong>asesor comercial</strong>, sin necesidad de seleccionar una dirección externa ni coordinar transporte.
+        </p>
+
+        <!-- Mockup Centrado: Recojo en mostrador -->
+        <div class="mobile-showcase" style="margin: 0 auto 16px;">
+          <div class="mobile-mockup-frame">
+              <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 224.png" alt="Modalidad de recojo en almacén" class="mobile-sharp-img"> 
+          </div>
+          <span class="mobile-caption">Modalidad de recojo directo en almacén</span>
+        </div>
+      </section>
+
+      <!-- Sección 4: Modalidad Entrega por Transportista y Buscador de Agencia -->
+      <section class="section-block">
+        <h2 class="section-title">4. Modalidad entrega por transportista y buscador de agencia</h2>
+        <p class="section-subtext">
+          Cuando el envío se realiza por agencia de carga o encomienda, al marcar <em>Entrega por Transportista</em> se habilita el campo para abrir el buscador de agencias de transporte autorizadas, permitiendo filtrar <strong>a demanda</strong> por nombre o terminal y confirmar tanto la dirección de destino como la agencia asignada.
+        </p>
+
+        <!-- FILA SUPERIOR: 2 Capturas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); margin-bottom: 24px;">
+          
+          <!-- Mockup 1: Selección de Entrega por Transportista -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 225.png" alt="Selección de Entrega por Transportista" class="mobile-sharp-img"> 
+            </div>
+            <span class="mobile-caption">Opción Entrega por Transportista seleccionada</span>
+          </div>
+
+          <!-- Mockup 2: Despliegue de direcciones -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 226.png" alt="Selección de dirección de destino" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Selección de dirección de destino</span>
+          </div>
+
+        </div>
+
+        <!-- FILA INFERIOR: 2 Capturas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); margin-bottom: 16px;">
+          
+          <!-- Mockup 3: Búsqueda de Agencia -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 227.png" alt="Buscador de agencias de transporte" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Buscador de agencias de transporte</span>
+          </div>
+
+          <!-- Mockup 4: Agencia Asignada y Opción Continuar -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.6-PASO4/image 228.png" alt="Agencia asignada y opción Continuar habilitada" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Agencia asignada y opción Continuar lista para avanzar</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Ficha Técnica de Controles (3 Columnas) -->
       <section class="section-block">
         <h2 class="section-title">Ficha técnica de controles</h2>
         <p class="section-subtext">
-          Módulo de Pedidos MOBILE y Despacho ERP: funciones operativas y reglas de negocio asociadas a las formas de cobro.
+          Resumen de los controles y opciones disponibles durante la selección del tipo de entrega.
         </p>
 
         <div class="table-container">
@@ -228,68 +273,55 @@
             <thead>
               <tr>
                 <th>Control / Elemento</th>
-                <th>Tipo</th>
                 <th>Estado</th>
                 <th>Función Operativa</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td class="col-highlight">Cabecera de Cliente</td>
-                <td>Tarjeta informativa</td>
-                <td>Lectura</td>
-                <td>Confirma la razón social y RUC del cliente asignado a la <strong>Nota de Pedido</strong>.</td>
+                <td class="col-highlight">Opción Local del Cliente</td>
+                <td>Interactivo</td>
+                <td>Configura el envío hacia el local del cliente y habilita el selector de direcciones registradas.</td>
               </tr>
               <tr>
-                <td class="col-highlight">Opción CONTADO</td>
-                <td>Tarjeta de selección</td>
+                <td class="col-highlight">Opción Recojo en Almacén</td>
                 <td>Interactivo</td>
-                <td>Pago directo sin validaciones crediticias ni trámites posteriores.</td>
+                <td>Configura el retiro directo en nuestros <strong>almacenes</strong> sin solicitar dirección externa.</td>
               </tr>
               <tr>
-                <td class="col-highlight">Opción CRÉDITO</td>
-                <td>Tarjeta de selección</td>
+                <td class="col-highlight">Opción Entrega por Transportista</td>
                 <td>Interactivo</td>
-                <td>Valida <strong>límite de crédito</strong> disponible y ausencia de documentos vencidos.</td>
+                <td>Configura el envío mediante agencia de transporte y habilita el buscador de agencias.</td>
               </tr>
               <tr>
-                <td class="col-highlight">Opción LETRA</td>
-                <td>Tarjeta de selección</td>
-                <td>Interactivo</td>
-                <td>Fija pago documentado; activa el formulario de cronograma en la aprobación de despacho.</td>
+                <td class="col-highlight">Dirección de Despacho</td>
+                <td>Condicional</td>
+                <td>Despliega las direcciones registradas del cliente para elegir el punto de entrega.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Buscador de Agencia de Transporte</td>
+                <td>Condicional</td>
+                <td>Abre la pantalla para buscar y asignar la agencia de transporte encargada del traslado.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Opción Continuar</td>
-                <td>Opción de acción primaria</td>
-                <td>Condicional</td>
-                <td>Se activa en azul corporativo al elegir una forma de cobro para pasar al Paso 4.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Formulario Datos de Letras</td>
-                <td>Modal de despacho</td>
-                <td>Condicional</td>
-                <td>Permite registrar banco, número de letras, fecha inicial y días entre cuotas.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight">Acción Generar Cronograma</td>
-                <td>Opción secundaria</td>
                 <td>Activo</td>
-                <td>Calcula las fechas de vencimiento automáticas antes de confirmar despacho en <strong>almacenes</strong>.</td>
+                <td>Confirma la modalidad de entrega elegida y avanza al Paso 5: Opciones de grabado.</td>
               </tr>
             </tbody>
           </table>
         </div>
       </section>
 
-      <!-- Paginación Inferior Conectada al Módulo 3.6 -->
+      <!-- Paginación Inferior Conectada al Módulo 3.7 -->
       <footer class="pagination-footer">
-        <a href="3.4-tarjetas-repuestos.html" class="nav-prev" style="text-decoration: none;">
+        <a href="3.5-forma-cobro.html" class="nav-prev" style="text-decoration: none;">
           <span class="nav-sub">ANTERIOR</span>
-          <span class="nav-link">← 3.4 Paso 2: Tarjetas de Repuestos y Selección de Cantidades</span>
+          <span class="nav-link">← 3.5 Paso 3: Selección de Forma de Cobro</span>
         </a>
-        <a href="3.6-tipo-entrega.html" class="nav-next" style="text-decoration: none;">
+        <a href="3.7-opciones-grabado.html" class="nav-next" style="text-decoration: none;">
           <span class="nav-sub">SIGUIENTE</span>
-          <span class="nav-link">3.6 Paso 4: Selección del Tipo de Entrega →</span>
+          <span class="nav-link">3.7 Paso 5: Opciones de Grabado →</span>
         </a>
       </footer>
     </main>

@@ -137,7 +137,7 @@
       <!-- Encabezado de Página -->
       <h1 class="page-title">1.3 Bandeja principal</h1>
       <p class="lead-text">
-        Panel operativo central para el seguimiento, monitoreo transaccional y gestión integral de Notas de Pedido generadas en campo.
+        Pantalla principal para consultar, hacer seguimiento y gestionar todas tus Notas de Pedido.
       </p>
 
       <!-- Nota descriptiva principal / Sincronización ERP -->
@@ -145,30 +145,30 @@
         <span class="warning-icon">ℹ️</span>
         <div class="callout-content">
           <p>
-            <strong>Sincronización y Trazabilidad Operativa ERP:</strong> El seguimiento de las Notas de Pedido opera de forma dinámica, sincronizando en tiempo real las aprobaciones comerciales, estados crediticios y despachos en <strong>almacenes</strong> directamente con el ERP central DSI-NET.
+            <strong>Sincronización en tiempo real:</strong> Cada cambio de estado en tus Notas de Pedido —ya sea la aprobación comercial, la revisión crediticia o la preparación en <strong>almacenes</strong>— se actualiza al instante con DSI-NET ERP.
           </p>
         </div>
       </div>
 
       <!-- Vistas Segmentadas y Casos de Interfaz -->
       <section class="section-block">
-        <h2 class="section-title">Vistas segmentadas y casos de interfaz</h2>
+        <h2 class="section-title">Pestañas de organización en la bandeja</h2>
         <p class="section-subtext">
-          Topología de navegación y segmentación de datos transaccionales para optimizar la velocidad de respuesta del asesor comercial en campo.
+          La bandeja divide tus Notas de Pedido en dos pestañas superiores para que encuentres rápidamente las órdenes activas y las ya atendidas.
         </p>
 
         <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr);">
           <div class="feature-card">
-            <h3>Pestaña "Pendientes" (Activo / En Gestión)</h3>
+            <h3>Pestaña "Pendientes" (En gestión)</h3>
             <p>
-              Notas de Pedido en tránsito bajo validación comercial, evaluación de crédito o asignación de despacho en almacén central y sucursales. Mantiene priorización por semaforización de entrega y alertas de stock de <strong>repuestos</strong> en <strong>almacenes</strong> en campo.
+              Muestra las Notas de Pedido que aún están en proceso: por aprobar en ventas, por enviar a despacho para iniciar las labores de <strong>picking</strong> y <strong>packing</strong> en <strong>almacenes</strong>, o en validación de cobranza.
             </p>
           </div>
 
           <div class="feature-card">
-            <h3>Pestaña "Finalizadas" (Cerrado / Concluido)</h3>
+            <h3>Pestaña "Finalizadas" (Concluidas)</h3>
             <p>
-              Notas de Pedido entregadas, facturadas o archivadas históricamente para consulta rápida y emisión de reportes <strong>a demanda</strong>. Permite acceder a los comprobantes electrónicos emitidos asociados a cada correlativo e integra un filtro de fechas <strong>a demanda</strong>.
+              Agrupa las Notas de Pedido ya entregadas o facturadas para consulta histórica. Incluye un filtro por fechas y permite revisar el detalle y los comprobantes emitidos de cada orden.
             </p>
           </div>
         </div>
@@ -193,11 +193,11 @@
           </div>
         </div>
 
-      <!-- Ficha Técnica de Opciones y Controles -->
+      <!-- Ficha Técnica de Opciones y Controles (3 Columnas) -->
       <section class="section-block">
         <h2 class="section-title">Ficha técnica de campos y controles</h2>
         <p class="section-subtext">
-          Matriz analítica de variables de interfaz, opciones de acción y comportamiento transaccional en campo.
+          Resumen de las herramientas y opciones disponibles dentro de la bandeja principal.
         </p>
 
         <div class="table-container">
@@ -212,23 +212,23 @@
             <tbody>
               <tr>
                 <td class="col-highlight">Buscador y pestañas</td>
-                <td>Permite filtrar <strong>a demanda</strong> por nombre de cliente y separar Notas de Pedido pendientes de las ya concluidas.</td>
-                <td>Utiliza la pestaña "Pendientes" para dar seguimiento a las Notas de Pedido que aún no han sido despachadas en <strong>almacenes</strong>.</td>
+                <td>Permite buscar <strong>a demanda</strong> por nombre de cliente o número correlativo y alternar entre órdenes pendientes y finalizadas.</td>
+                <td>Usa la pestaña "Pendientes" para hacer seguimiento a las Notas de Pedido que aún no concluyen su atención en <strong>almacenes</strong>.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Estado de la Nota de Pedido</td>
-                <td>Indica la etapa transaccional en la que se encuentra la orden comercial (ejemplo: 'Abierta' o 'Aprobación de Despacho').</td>
-                <td>Si la orden permanece en estado "Abierta", la Nota de Pedido aún no ha sido confirmada para despacho en <strong>almacenes</strong>.</td>
+                <td>Muestra la etapa actual de la orden (por ejemplo: <em>Nuevo</em>, <em>Abierta</em> o <em>Aprobación de Ventas</em>).</td>
+                <td>Mientras figure como <em>Nuevo</em> o <em>Abierta</em>, el stock de los <strong>repuestos</strong> aún no está comprometido.</td>
               </tr>
               <tr>
-                <td class="col-highlight">Opción Editar / Aprobar</td>
-                <td>La opción 'Editar' permite actualizar <strong>repuestos</strong> y cantidades; la opción 'Aprobar Ventas' confirma la Nota de Pedido formalmente.</td>
-                <td>El <strong>asesor comercial</strong> solo puede modificar Notas de Pedido que permanezcan en estado 'Abierta'.</td>
+                <td class="col-highlight">Opciones Editar / Aprobar Ventas</td>
+                <td>La <strong>opción</strong> <em>Editar</em> permite modificar <strong>repuestos</strong> y cantidades; <em>Aprobar Ventas</em> confirma la orden comercialmente.</td>
+                <td>Al aprobar por ventas, el stock de la Nota de Pedido queda comprometido; solo puede editarse si aún no está aprobada o tras pulsar <em>Abrir</em>.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Opción Nuevo (+)</td>
                 <td>Inicia el <strong>flujo de varios pasos</strong> para registrar una nueva Nota de Pedido.</td>
-                <td>Permite al <strong>asesor comercial</strong> iniciar una venta en campo con un cliente asignado en cartera o gestionado <strong>a demanda</strong>.</td>
+                <td>Permite al <strong>asesor comercial</strong> generar una venta <strong>en campo</strong> tanto para clientes habituales como nuevos.</td>
               </tr>
             </tbody>
           </table>

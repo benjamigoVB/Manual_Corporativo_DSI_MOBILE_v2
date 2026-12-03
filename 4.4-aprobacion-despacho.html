@@ -1,76 +1,377 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#102B78">
-    <title>DSISAC | Página en desarrollo</title>
-    <link rel="stylesheet" href="desarrollo.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>4.4 Aprobación de Despacho - Documentación Oficial MOBILE</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <main class="container">
+  <!-- 1. Header Superior Global -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <!-- Botón menú hamburguesa para celulares -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de navegación">☰</button>
 
-        <header class="header">
-            <img src="IMAGENES/1-INTRODUCCION/1.1-DSI-MOBILE/LOGO_DSI.svg" alt="DSISAC Logo" class="logo">
-        </header>
+        <div class="logo-box">
+          <span class="logo-icon">📘</span>
+          <div class="logo-text-group">
+            <span class="logo-title">DSI MOBILE</span>
+            <span class="logo-subtitle">MANUAL DE USUARIO</span>
+          </div>
+        </div>
+      </div>
 
-        <section class="content">
+      <!-- Buscador superior con atajo de teclado Ctrl+K -->
+      <div class="global-search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="globalSearch" placeholder="Buscar referencia o contenido...">
+        <kbd class="shortcut-key">Ctrl+K</kbd>
+      </div>
 
-            <div class="illustration">
-                <div class="circle circle-one"></div>
-                <div class="circle circle-two"></div>
+      <div class="topbar-right">
+        <!-- Botón Modo Oscuro / Claro -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Cambiar tema visual" title="Modo Oscuro / Claro">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-                <div class="construction-icon">
-                    <span>⚙</span>
-                </div>
+  <!-- 2. Contenedor Maestro -->
+  <div class="layout-container">
 
-                <div class="floating-dot dot-one"></div>
-                <div class="floating-dot dot-two"></div>
-                <div class="floating-dot dot-three"></div>
+    <!-- Menú Lateral de Navegación -->
+    <aside class="sidebar">
+      <div class="sidebar-filter-wrapper">
+        <input type="text" id="sidebarSearch" placeholder="Filtrar por título...">
+      </div>
+
+      <nav class="nav-tree">
+        <!-- Grupo 1: Introducción y Entorno -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group1">
+            <span class="arrow">▶</span> 1. INTRODUCCIÓN Y ENTORNO
+          </button>
+          <ul class="nav-subitems" id="group1" style="display: none;">
+            <li><a href="index.html">1.1 ¿Qué es DSI MOBILE?</a></li>
+            <li><a href="1.2-autenticacion.html">1.2 Autenticación para mayor seguridad</a></li>
+            <li><a href="1.3-bandeja-principal.html">1.3 Bandeja principal</a></li>
+            <li><a href="1.4-opciones-configuracion.html">1.4 Opciones y configuración básica</a></li>
+          </ul>
+        </div>
+
+        <!-- Grupo 2: Consultas Comerciales y Cartera -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group2">
+            <span class="arrow">▶</span> 2. CONSULTAS COMERCIALES Y CARTERA
+          </button>
+          <ul class="nav-subitems" id="group2" style="display: none;">
+            <li><a href="2.1-reporte-stock.html">2.1 Reporte de Stock</a></li>
+            <li><a href="2.2-lista-precios.html">2.2 Lista de Precios</a></li>
+            <li><a href="2.3-estado-cuenta-cliente.html">2.3 Estado de Cuenta del Cliente</a></li>
+          </ul>
+        </div>
+
+        <!-- Grupo 3: Nota de Pedido en Campo -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group3">
+            <span class="arrow">▶</span> 3. NOTA DE PEDIDO EN CAMPO
+          </button>
+          <ul class="nav-subitems" id="group3" style="display: none;">
+            <li><a href="3.1-inicio-flujo.html">3.1 Inicio del flujo</a></li>
+            <li><a href="3.2-seleccion-cliente.html">3.2 Paso 1: Selección y validación del cliente</a></li>
+            <li><a href="3.3-registro-cliente-nuevo.html">3.3 Registro rápido de cliente nuevo</a></li>
+            <li><a href="3.4-tarjetas-repuestos.html">3.4 Paso 2: Tarjetas de Repuestos y Selección de Cantidades</a></li>
+            <li><a href="3.5-forma-cobro.html">3.5 Paso 3: Selección de Forma de Cobro</a></li>
+            <li><a href="3.6-tipo-entrega.html">3.6 Paso 4: Selección del Tipo de Entrega</a></li>
+            <li><a href="3.7-opciones-grabado.html">3.7 Paso 5: Opciones de Grabado</a></li>
+            <li><a href="3.8-listado-consultas.html">3.8 Listado y consultas de Notas de Pedido a demanda</a></li>
+          </ul>
+        </div>
+
+        <!-- Grupo 4: Aprobaciones y Operaciones de Almacén -->
+        <div class="nav-group">
+          <button class="group-toggle" data-target="group4">
+            <span class="arrow">▼</span> 4. APROBACIONES Y ALMACÉN
+          </button>
+          <ul class="nav-subitems" id="group4" style="display: block;">
+            <li><a href="4.1-estado-nuevo.html">4.1 Estado Nuevo</a></li>
+            <li><a href="4.2-estado-modificado.html">4.2 Edición y Estado Modificado</a></li>
+            <li><a href="4.3-aprobacion-ventas.html">4.3 Aprobación de Ventas y opción "Abrir NP"</a></li>
+            <li class="active"><a href="4.4-aprobacion-despacho.html">4.4 Aprobación de Despacho</a></li>
+            <li><a href="4.5-aprobacion-cobranzas.html">4.5 Aprobación de Cobranzas</a></li>
+            
+            <!-- Subgrupo anidado: 4.6 Preparación y Salida en Almacén -->
+            <li class="nav-subgroup">
+              <button class="group-toggle sub-toggle" data-target="subgroup-almacen">
+                <span class="arrow">▶</span> 4.6 Preparación y Salida en Almacén
+              </button>
+              <ul class="nav-nested-items" id="subgroup-almacen" style="display: none; padding-left: 14px;">
+                <li><a href="4.6.1-picking.html">Picking (Selección de repuestos)</a></li>
+                <li><a href="4.6.2-packing.html">Packing (Control y embalaje)</a></li>
+                <li><a href="4.6.3-asignacion-bultos.html">Asignación de Bultos (Rotulado final)</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+      <!-- Migas de pan -->
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <a href="index.html">Docs</a>
+        <span class="sep">/</span>
+        <a href="4.1-estado-nuevo.html">4. Aprobaciones y Almacén</a>
+        <span class="sep">/</span>
+        <span class="current">4.4 Aprobación de Despacho</span>
+      </nav>
+
+      <!-- Encabezado de Página -->
+      <h1 class="page-title">4.4 Aprobación de Despacho</h1>
+      <p class="lead-text">
+        Revisión previa según la forma de cobro, registro de datos bancarios o cronograma de letras y pase hacia almacenes[cite: 16].
+      </p>
+
+      <!-- Nota descriptiva principal -->
+      <div class="callout-box">
+        <span class="warning-icon">ℹ️</span>
+        <div class="callout-content">
+          <p>
+            <strong>Pantalla adaptable según la Forma de Cobro:</strong> La vista de <strong>Aprobación de Despacho</strong> solicita únicamente los datos necesarios según la condición de pago de la <strong>Nota de Pedido</strong>: confirmación directa para <em>Crédito</em>, un comentario opcional para <em>Contado</em>, selección obligatoria de Banco y N° de Operación para <em>Depósito</em>, y el cronograma de pagos en <em>Datos de letras</em> cuando la venta es con <em>Letra</em>[cite: 16].
+          </p>
+        </div>
+      </div>
+
+      <!-- Sección 1: Acceso a Aprobación de Despacho desde la Tarjeta -->
+      <section class="section-block">
+        <h2 class="section-title">1. Acceso a Aprobación de Despacho desde la Tarjeta</h2>
+        <p class="section-subtext">
+          En la bandeja principal, el usuario pulsa la <strong>opción</strong> <em>Aprob. Despacho</em> en una <strong>Nota de Pedido</strong> que ya cuente con la aprobación comercial (distintivo <strong>APROBACIÓN DE VENTAS</strong> e indicador verde <strong>VENTAS</strong>) para abrir la pantalla de revisión previa al envío hacia <strong>almacenes</strong>[cite: 16].
+        </p>
+
+        <!-- Mockup Centrado: 1 imagen -->
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
+          <div class="mobile-mockup-frame">
+            <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 289.png" alt="Selección de la opción Aprob. Despacho en la tarjeta de Nota de Pedido" class="mobile-sharp-img">
+          </div>
+          <span class="mobile-caption">Acceso desde la opción Aprob. Despacho en la tarjeta</span>
+        </div>
+      </section>
+
+      <!-- Sección 2: Modalidad Crédito -->
+      <section class="section-block">
+        <h2 class="section-title">2. Modalidad Crédito</h2>
+        <p class="section-subtext">
+          Cuando la <strong>Nota de Pedido</strong> tiene forma de cobro <strong>CRÉDITO</strong>, la pantalla muestra un flujo directo sin campos bancarios ni cronogramas adicionales, permitiendo pulsar inmediatamente la <strong>opción</strong> primaria <em>Confirmar Aprobación de Despacho</em> para continuar hacia <strong>almacenes</strong>.
+        </p>
+
+        <!-- Mockup Centrado: 1 imagen -->
+        <div class="mobile-showcase" style="margin: 0 auto 32px;">
+          <div class="mobile-mockup-frame">
+            <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 290.png" alt="Pantalla de Aprobación de Despacho en modalidad Crédito" class="mobile-sharp-img">
+          </div>
+          <span class="mobile-caption">Vista simplificada para Notas de Pedido con forma de cobro Crédito</span>
+        </div>
+      </section>
+
+      <!-- Sección 2: Modalidades Contado y Depósito (Datos Bancarios) -->
+      <section class="section-block">
+        <h2 class="section-title">3. Modalidades Contado y Depósito (Datos Bancarios)</h2>
+        <p class="section-subtext">
+          Cuando la forma de cobro es <strong>CONTADO</strong>, la pantalla muestra un campo de comentario opcional para añadir indicaciones (como pagos por billetera digital) antes de confirmar. Si la modalidad es <strong>DEPÓSITO</strong>, es obligatorio elegir el <em>Banco</em> e ingresar el <em>N° de Operación</em> del comprobante bancario antes de pulsar la <strong>opción</strong> <em>Confirmar Aprobación de Despacho</em>[cite: 16].
+        </p>
+
+        <!-- Galería de 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 1: Modalidad Contado -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 291.png" alt="Pantalla de Aprobación de Despacho en modalidad Contado" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Modalidad Contado con comentario opcional</span>
+          </div>
 
-            <span class="status">
-                <span class="status-dot"></span>
-                EN CONSTRUCCIÓN
-            </span>
-
-            <h1>
-                Estamos construyendo
-                <span>algo nuevo.</span>
-            </h1>
-
-            <p class="description">
-                Estamos trabajando para ofrecerte una experiencia
-                digital renovada. Nuestra página web se encuentra
-                actualmente en desarrollo.
-            </p>
-
-            <div class="progress-container">
-                <div class="progress-label">
-                    <span>Preparando nuestra nueva web</span>
-                    <span class="progress-dots">...</span>
-                </div>
-
-                <div class="progress-bar">
-                    <div class="progress-fill"></div>
-                </div>
+          <!-- Pantalla 2: Modalidad Depósito -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 296.png" alt="Pantalla de Aprobación de Despacho en modalidad Depósito" class="mobile-sharp-img">
             </div>
+            <span class="mobile-caption">Modalidad Depósito con registro de Banco y N° de Operación</span>
+          </div>
 
-            <p class="thanks">
-                Gracias por tu paciencia y confianza.
-            </p>
+        </div>
+      </section>
 
-        </section>
+      <!-- Sección 3: Modalidad Letra (Datos de Letras y Cronograma) -->
+      <section class="section-block">
+        <h2 class="section-title">4. Modalidad Letra (Datos de Letras y Cronograma)</h2>
+        <p class="section-subtext">
+          Si la forma de cobro es <strong>LETRA</strong>, se muestran las pestañas <em>Datos de letras</em> y <em>Estado de cuenta</em> (para revisar el <strong>saldo por cobrar</strong> del cliente). El usuario debe seleccionar el <em>Banco</em>, indicar la <em>Cantidad de Letras</em>, la fecha de <em>Primer Vencimiento</em> y los <em>Días entre Vencimientos</em> (30 días por defecto), y pulsar la <strong>opción</strong> <em>Generar Cronograma</em> para calcular las cuotas y fechas antes de confirmar[cite: 16].
+        </p>
 
-        <footer class="footer">
-            <div class="footer-line"></div>
-            <p>© 2026 DSISAC. Todos los derechos reservados.</p>
-            <span>Innovación · Tecnología · Soluciones</span>
-        </footer>
+        <!-- Galería de 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 1: Datos de letras y opción Generar Cronograma -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 294.png" alt="Formulario de Datos de letras y opción Generar Cronograma" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Ingreso de condiciones y opción Generar Cronograma</span>
+          </div>
 
+          <!-- Pantalla 2: Cronograma de letras generado -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 295.png" alt="Vista del cronograma de vencimientos e importes generado" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Cronograma de fechas e importes generado</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Sección 4: Confirmación Final y Pase a Aprobación de Cobranzas -->
+      <section class="section-block">
+        <h2 class="section-title">5. Confirmación Final y Pase a Aprobación de Cobranzas</h2>
+        <p class="section-subtext">
+          Al pulsar <em>Confirmar Aprobación de Despacho</em> (también disponible de forma directa cuando la venta es a <strong>CRÉDITO</strong>), aparece el mensaje <em>¿Aprobar Despacho?</em>. Al confirmar con la <strong>opción</strong> <em>Sí, Aprobar</em>, la <strong>Nota de Pedido</strong> se sincroniza con DSI-NET ERP, ilumina en verde el indicador <strong>DESPACHO</strong> y avanza al estado <strong>APROBACIÓN DE COBRANZAS</strong>[cite: 16].
+        </p>
+
+        <!-- Galería de 2 pantallas lado a lado -->
+        <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
+          
+          <!-- Pantalla 1: Ventana de confirmación ¿Aprobar Despacho? -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 297.png" alt="Ventana de confirmación ¿Aprobar Despacho?" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Ventana de confirmación antes de autorizar despacho</span>
+          </div>
+
+          <!-- Pantalla 2: Tarjeta actualizada en estado Aprobación de Cobranzas -->
+          <div class="mobile-showcase" style="margin: 0 auto;">
+            <div class="mobile-mockup-frame">
+              <img src="IMAGENES/4-APROBACIONES-OPERACIONES/4.4-APROBACION-DESPACHO/image 298.png" alt="Tarjeta actualizada con indicador Despacho en verde" class="mobile-sharp-img">
+            </div>
+            <span class="mobile-caption">Nota de Pedido aprobada en despacho</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Tabla de Datos Técnicos (Sin columnas ni badges numéricos) -->
+      <section class="section-block">
+        <h2 class="section-title">Ficha técnica de controles</h2>
+        <p class="section-subtext">
+          Detalle funcional de los campos y opciones disponibles durante la Aprobación de Despacho según la forma de cobro.
+        </p>
+
+        <div class="table-container">
+          <table class="tech-table">
+            <thead>
+              <tr>
+                <th>Control / Elemento</th>
+                <th>Tipo de Componente</th>
+                <th>Estado</th>
+                <th>Descripción Funcional</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-highlight">Opción Aprob. Despacho (en tarjeta)</td>
+                <td>Opción contorneada con icono</td>
+                <td>Activo</td>
+                <td>Abre la pantalla de Aprobación de Despacho de la Nota de Pedido seleccionada.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Indicador Forma de Cobro</td>
+                <td>Etiqueta informativa</td>
+                <td>Lectura</td>
+                <td>Muestra la condición de pago de la orden (Crédito, Contado, Depósito o Letra) que define los campos requeridos.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Pestañas Datos de letras / Estado de cuenta</td>
+                <td>Control de pestañas</td>
+                <td>Condicional (Letra)</td>
+                <td>Permite alternar entre el registro de letras y la consulta del saldo por cobrar del cliente.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Selector Banco</td>
+                <td>Lista desplegable</td>
+                <td>Obligatorio (Depósito / Letra)</td>
+                <td>Permite elegir la entidad financiera asociada al depósito bancario o a la gestión de letras.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Campo N° de Operación</td>
+                <td>Campo de texto / numérico</td>
+                <td>Obligatorio (Depósito)</td>
+                <td>Registra el código de operación del comprobante bancario antes de autorizar el despacho.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Campo Cantidad de Letras</td>
+                <td>Campo numérico</td>
+                <td>Obligatorio (Letra)</td>
+                <td>Define en cuántas cuotas o letras se dividirá el importe total de la Nota de Pedido.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Campo Primer Vencimiento</td>
+                <td>Selector de fecha</td>
+                <td>Obligatorio (Letra)</td>
+                <td>Establece la fecha de vencimiento de la primera letra.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Campo Días entre Vencimientos</td>
+                <td>Campo numérico</td>
+                <td>Obligatorio (Letra)</td>
+                <td>Define cada cuántos días vencerán las siguientes letras (30 días por defecto).</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Opción Generar Cronograma</td>
+                <td>Opción secundaria con icono</td>
+                <td>Activo (Letra)</td>
+                <td>Calcula automáticamente las fechas y montos de cada letra antes de confirmar.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Campo Comentario</td>
+                <td>Área de texto</td>
+                <td>Opcional</td>
+                <td>Permite añadir observaciones internas para el área de despacho o almacenes.</td>
+              </tr>
+              <tr>
+                <td class="col-highlight">Opción Confirmar Aprobación de Despacho</td>
+                <td>Opción primaria azul</td>
+                <td>Activo</td>
+                <td>Valida los datos ingresados y abre el mensaje de confirmación final (Sí, Aprobar) hacia DSI-NET ERP[cite: 16].</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Paginación Inferior -->
+      <footer class="pagination-footer">
+        <a href="4.3-aprobacion-ventas.html" class="nav-prev" style="text-decoration: none;">
+          <span class="nav-sub">ANTERIOR</span>
+          <span class="nav-link">← 4.3 Aprobación de Ventas y opción "Abrir NP"</span>
+        </a>
+        <a href="4.5-aprobacion-cobranzas.html" class="nav-next" style="text-decoration: none;">
+          <span class="nav-sub">SIGUIENTE</span>
+          <span class="nav-link">4.5 Aprobación de Cobranzas →</span>
+        </a>
+      </footer>
     </main>
+  </div>
 
+  <script src="main.js"></script>
 </body>
 </html>

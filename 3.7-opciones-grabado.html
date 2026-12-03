@@ -137,7 +137,7 @@
       <!-- Encabezado de Página -->
       <h1 class="page-title">3.7 Paso 5: Opciones de Grabado</h1>
       <p class="lead-text">
-        Resumen consolidado, opciones de confirmación comercial, captura de notas y generación de comprobante PDF e histórico.
+        Resumen final, opciones para grabar o aprobar la Nota de Pedido, ingreso de notas y consulta del comprobante en PDF e histórico.
       </p>
 
       <!-- Nota descriptiva principal / Impacto de Estado en DSI-NET ERP -->
@@ -145,7 +145,7 @@
         <span class="warning-icon">ℹ️</span>
         <div class="callout-content">
           <p>
-            <strong>Consideración de Impacto de Estado en DSI-NET ERP:</strong> Elegir "No, Solo Grabar" guarda la orden como cotización (Estado Nuevo) y no compromete stock. Por el contrario, pulsar "Sí, Aprobar Ventas" compromete el stock; el modal complementario permite agregar notas de entrega antes del grabado final, abriendo la pantalla de detalle con seguimiento histórico en línea de tiempo y emisión de comprobante en formato PDF.
+            <strong>¿Qué ocurre al grabar?:</strong> Si eliges <em>No, Solo Grabar</em>, la <strong>Nota de Pedido</strong> se guarda como cotización en <strong>Estado Nuevo</strong> y el stock de los <strong>repuestos</strong> aún no queda comprometido. Si eliges <em>Sí, Aprobar Ventas</em>, el stock ingresado en la Nota de Pedido queda <strong>comprometido</strong> de inmediato en DSI-NET ERP. En ambos casos podrás añadir una nota de entrega antes de finalizar y revisar el histórico y el comprobante en PDF.
           </p>
         </div>
       </div>
@@ -154,7 +154,7 @@
       <section class="section-block">
         <h2 class="section-title">1. Resumen final de la Nota de Pedido</h2>
         <p class="section-subtext">
-          Presenta la tarjeta consolidada con información comercial del cliente, método y condición de pago, listado de <strong>repuestos</strong> con accesos de edición y borrado directo, especificación del destino de despacho logístico, cálculo de importes totales en soles (S/.) y la botonera de acciones finales en el pie de pantalla.
+          Muestra el resumen completo antes de guardar: datos del cliente, forma de cobro, lista de <strong>repuestos</strong> (con opciones para editar cantidades o quitar piezas), modalidad de entrega en <strong>almacenes</strong> o destino, el monto total en soles (S/.) y las opciones finales en la parte inferior.
         </p>
 
         <!-- Mockup Centrado: Resumen Final de la NP -->
@@ -162,7 +162,7 @@
           <div class="mobile-mockup-frame">
               <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 268.png" alt="Resumen final de la Nota de Pedido" class="mobile-sharp-img"> 
           </div>
-          <span class="mobile-caption">Resumen consolidado de la Nota de Pedido previo a la confirmación</span>
+          <span class="mobile-caption">Resumen consolidado de la Nota de Pedido antes de confirmar</span>
         </div>
       </section>
 
@@ -170,26 +170,26 @@
       <section class="section-block">
         <h2 class="section-title">2. Diálogo de decisión comercial: ¿aprobar por ventas?</h2>
         <p class="section-subtext">
-          Al presionar la acción principal 'Grabar Nota de Pedido', se dispara este cuadro de diálogo modal estructurado con tres alternativas operativas: 'Cancelar' (mantiene en pantalla), 'No, Solo Grabar' (guarda la orden preliminar en Estado Nuevo / Cotización) y 'Sí, Aprobar Ventas' (emite la aprobación comercial directa destacada en color verde).
+          Al pulsar la <strong>opción</strong> <em>Grabar Nota de Pedido</em>, aparece una ventana con tres alternativas: <em>Cancelar</em> (para regresar al resumen), <em>No, Solo Grabar</em> (guarda la orden preliminar en Estado Nuevo sin comprometer stock) y <em>Sí, Aprobar Ventas</em> (aprueba comercialmente la orden y deja comprometido el stock de los <strong>repuestos</strong>).
         </p>
 
         <!-- Bloque de 2 capturas móviles lado a lado -->
         <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); margin-bottom: 16px;">
           
-          <!-- Mockup 1: Formulario de forma de cobro (Opción Grabar destacada) -->
+          <!-- Mockup 1: Opción Grabar Nota de Pedido -->
           <div class="mobile-showcase" style="margin: 0 auto;">
             <div class="mobile-mockup-frame">
-                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 269.png" alt="Formulario de forma de cobro" class="mobile-sharp-img">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 269.png" alt="Opción Grabar Nota de Pedido en el resumen" class="mobile-sharp-img">
             </div>
-            <span class="mobile-caption">Formulario de forma de cobro</span>
+            <span class="mobile-caption">Selección de la opción Grabar Nota de Pedido</span>
           </div>
 
-          <!-- Mockup 2: Formulario completado (Modal ¿Aprobar por Ventas?) -->
+          <!-- Mockup 2: Ventana ¿Aprobar por Ventas? -->
           <div class="mobile-showcase" style="margin: 0 auto;">
             <div class="mobile-mockup-frame">
-                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 270.png" alt="Formulario completado" class="mobile-sharp-img">
+                <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 270.png" alt="Ventana de decisión ¿Aprobar por Ventas?" class="mobile-sharp-img">
             </div>
-            <span class="mobile-caption">Formulario completado</span>
+            <span class="mobile-caption">Ventana de decisión ¿Aprobar por Ventas?</span>
           </div>
 
         </div>
@@ -199,7 +199,7 @@
       <section class="section-block">
         <h2 class="section-title">3. Ventana modal emergente: Nota del Pedido</h2>
         <p class="section-subtext">
-          Ambas alternativas de grabado proceden obligatoriamente hacia el modal complementario "Nota del Pedido". Esta corriente provee un área de captura libre para ingresar observaciones logísticas, referencias de entrega en destino o comentarios para <strong>almacenes</strong> con un límite exacto de 254 caracteres antes del envío final con la <strong>opción</strong> "Grabar Pedido".
+          Tanto si eliges guardar como aprobar, se abre la ventana <em>Nota del Pedido</em>, donde el <strong>asesor comercial</strong> puede escribir indicaciones de entrega o comentarios para <strong>almacenes</strong> (hasta 254 caracteres) antes de confirmar con la <strong>opción</strong> <em>Grabar Pedido</em>.
         </p>
 
         <!-- Mockup Centrado: Modal Nota del Pedido -->
@@ -207,15 +207,15 @@
           <div class="mobile-mockup-frame">
               <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 271.png" alt="Ventana modal emergente: Nota del Pedido" class="mobile-sharp-img"> 
           </div>
-          <span class="mobile-caption">Ventana modal emergente para ingresar notas u observaciones de despacho</span>
+          <span class="mobile-caption">Ventana para ingresar observaciones o notas de entrega</span>
         </div>
       </section>
 
       <!-- Sección 4: Detalle de la Nota de Pedido Grabada -->
       <section class="section-block">
-        <h2 class="section-title">4. Detalle de la Nota de Pedido Grabada</h2>
+        <h2 class="section-title">4. Detalle de la Nota de Pedido grabada</h2>
         <p class="section-subtext">
-          Muestra la vista completa de la <strong>Nota de Pedido</strong> registrada con su número correlativo en la cabecera, los indicadores de estado (<em>Pendiente</em>, <em>Editable</em> y etapa de <em>Aprobación de ventas</em>), los datos del cliente, la forma de cobro, los <strong>almacenes</strong> asignados, el desglose detallado de <strong>repuestos</strong> solicitados, el monto total y las opciones inferiores para consultar el <em>Histórico</em> o el <em>Comprobante</em>.
+          Muestra la ficha completa de la <strong>Nota de Pedido</strong> registrada con su número correlativo en la parte superior, los indicadores de estado, los datos del cliente, la forma de cobro, los <strong>almacenes</strong> asignados, la lista de <strong>repuestos</strong> solicitados, el monto total y las opciones inferiores para revisar el <em>Histórico</em> o ver el <em>Comprobante</em>.
         </p>
 
         <!-- Mockup Centrado: Detalle de la Nota de Pedido Grabada -->
@@ -223,38 +223,38 @@
           <div class="mobile-mockup-frame">
             <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 272.png" alt="Detalle completo de la Nota de Pedido grabada con estados y opciones de gestión" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Vista completa de la Nota de Pedido grabada con estados y opciones de consulta</span>
+          <span class="mobile-caption">Vista completa de la Nota de Pedido grabada</span>
         </div>
       </section>
 
       <!-- Sección 5: Histórico de Estados y Línea de Tiempo -->
       <section class="section-block">
-        <h2 class="section-title">5. Histórico de Estados y Línea de Tiempo</h2>
+        <h2 class="section-title">5. Histórico de estados y línea de tiempo</h2>
         <p class="section-subtext">
-          Al pulsar la <strong>opción</strong> <em>Histórico</em>, se despliega una línea de tiempo vertical cronológica que muestra en tiempo real el avance de la <strong>Nota de Pedido</strong> a través de cada etapa del flujo operativo: <em>Abrir</em>, <em>Aprobación de ventas</em>, <em>Aprobación de despacho</em>, <em>Aprobación de cobranza</em>, <em>Impresión de picking</em>, <em>Impresión de packing</em> y <em>Asignación de bultos</em> en <strong>almacenes</strong>.
+          Al pulsar la <strong>opción</strong> <em>Histórico</em>, se muestra una línea de tiempo cronológica con el avance de la <strong>Nota de Pedido</strong> en cada etapa: <em>Abrir</em>, <em>Aprobación de ventas</em>, <em>Aprobación de despacho</em> (que da inicio a las labores de <strong>picking</strong> y <strong>packing</strong> en <strong>almacenes</strong>), <em>Aprobación de cobranza</em> y <em>Asignación de bultos</em>.
         </p>
 
         <!-- Mockup Centrado: Línea de Tiempo de Histórico -->
         <div class="mobile-showcase" style="margin: 0 auto 32px;">
           <div class="mobile-mockup-frame">
-            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 275.png" alt="Línea de tiempo cronológica con el histórico de estados de la Nota de Pedido" class="mobile-sharp-img">
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 275.png" alt="Opción Histórico en el detalle de la Nota de Pedido" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Opción histórico</span>
+          <span class="mobile-caption">Selección de la opción Histórico</span>
         </div>
 
         <div class="mobile-showcase" style="margin: 0 auto 32px;">
           <div class="mobile-mockup-frame">
             <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 273.png" alt="Línea de tiempo cronológica con el histórico de estados de la Nota de Pedido" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Línea de tiempo con el seguimiento de aprobaciones y despacho en almacenes</span>
+          <span class="mobile-caption">Línea de tiempo con el seguimiento de aprobaciones y preparación en almacenes</span>
         </div>
       </section>
 
       <!-- Sección 6: Comprobante en Formato PDF y Vista de Impresión -->
       <section class="section-block">
-        <h2 class="section-title">6. Comprobante en Formato PDF y Vista de Impresión</h2>
+        <h2 class="section-title">6. Comprobante en formato PDF y vista de impresión</h2>
         <p class="section-subtext">
-          Al pulsar la <strong>opción</strong> <em>Comprobante</em>, el sistema genera el documento imprimible formal de la <strong>Nota de Pedido</strong> en formato ISO A4 con el detalle de los <strong>repuestos</strong> y el desglose tributario completo (Subtotal, IGV y Total consolidado), optimizado para impresión térmica o láser, o para compartirlo de inmediato en PDF.
+          Al pulsar la <strong>opción</strong> <em>Comprobante</em>, se genera el documento formal de la <strong>Nota de Pedido</strong> en formato A4 con el detalle de los <strong>repuestos</strong>, cantidades y totales (Subtotal, IGV y Total), listo para imprimir o compartir en PDF con el cliente.
         </p>
 
         <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr); align-items: start; margin-bottom: 32px;">
@@ -262,27 +262,27 @@
         <!-- Mockup 1 -->
         <div class="mobile-showcase" style="margin: 0 auto;">
           <div class="mobile-mockup-frame">
-            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 276.png" alt="Vista previa de impresión y comprobante de Nota de Pedido en formato PDF" class="mobile-sharp-img">
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 276.png" alt="Opción Comprobante en el detalle de la Nota de Pedido" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Opción comprobante</span>
+          <span class="mobile-caption">Selección de la opción Comprobante</span>
         </div>
 
         <!-- Mockup 2 -->
         <div class="mobile-showcase" style="margin: 0 auto;">
           <div class="mobile-mockup-frame">
-            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 274.png" alt="Vista previa de impresión y comprobante de Nota de Pedido en formato PDF" class="mobile-sharp-img">
+            <img src="IMAGENES/3-NOTA-DE-PEDIDO/3.7-PASO5/image 274.png" alt="Vista previa del comprobante de Nota de Pedido en formato PDF" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Vista previa del comprobante de Nota de Pedido en formato PDF (ISO A4)</span>
+          <span class="mobile-caption">Vista previa del comprobante de Nota de Pedido en PDF</span>
         </div>
 
       </div>
       </section>
 
-<!-- Ficha Técnica de Controles -->
+      <!-- Ficha Técnica de Controles (3 Columnas) -->
       <section class="section-block">
         <h2 class="section-title">Ficha técnica de controles</h2>
         <p class="section-subtext">
-          Especificación detallada de elementos de formulario y validaciones lógicas en tiempo de ejecución.
+          Resumen de los controles y opciones disponibles en el Paso 5 para grabar y revisar la Nota de Pedido.
         </p>
 
         <div class="table-container">
@@ -290,83 +290,60 @@
             <thead>
               <tr>
                 <th>CONTROL / ELEMENTO</th>
-                <th>TIPO</th>
                 <th>ESTADO</th>
                 <th>FUNCIÓN OPERATIVA</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Opción + Agregar más</td>
-                <td>Botón de texto</td>
-                <td style="color: var(--color-success); font-weight: 600;">Accesible</td>
-                <td>Regresa al Paso 2 para sumar repuestos antes de grabar.</td>
+                <td class="col-highlight">Opción + Agregar más</td>
+                <td>Accesible</td>
+                <td>Regresa al Paso 2 para añadir más repuestos antes de grabar.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Acciones de edición / papelera</td>
-                <td>Iconos en fila</td>
-                <td style="color: var(--color-success); font-weight: 600;">Interactivos</td>
-                <td>Permite ajustar cantidades o eliminar un repuesto de la lista final.</td>
+                <td class="col-highlight">Acciones de edición / papelera</td>
+                <td>Interactivos</td>
+                <td>Permite modificar cantidades o quitar un repuesto del resumen final.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px; color: #DC2626;">Opción Cancelar NP</td>
-                <td>Botón terciario</td>
-                <td style="color: var(--color-success); font-weight: 600;">Habilitado</td>
-                <td>Cancela el flujo completo y retorna a la bandeja principal sin guardar la orden.</td>
+                <td class="col-highlight">Opción Cancelar NP</td>
+                <td>Habilitado</td>
+                <td>Cancela todo el registro y vuelve a la bandeja principal sin guardar la orden.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Opción Grabar Nota de Pedido</td>
-                <td>Botón de acción primaria</td>
-                <td style="color: var(--color-success); font-weight: 600;">Activo</td>
-                <td>Abre la ventana de decisión comercial '¿Aprobar por Ventas?'.</td>
+                <td class="col-highlight">Opción Grabar Nota de Pedido</td>
+                <td>Activo</td>
+                <td>Abre la ventana de decisión '¿Aprobar por Ventas?'.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px; color: var(--color-text);">Opción Cancelar (en diálogo)</td>
-                <td>Botón secundario</td>
-                <td style="color: var(--color-success); font-weight: 600;">Interactivo</td>
-                <td>Cierra el cuadro de diálogo y mantiene al usuario en la vista de resumen.</td>
+                <td class="col-highlight">Opción No, Solo Grabar</td>
+                <td>Interactivo</td>
+                <td>Guarda la Nota de Pedido en Estado Nuevo (cotización) sin comprometer el stock.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px; color: var(--color-text);">Opción No, Solo Grabar</td>
-                <td>Botón secundario</td>
-                <td style="color: var(--color-success); font-weight: 600;">Interactivo</td>
-                <td>Da pase a la ventana de observaciones para guardar la orden en Estado Nuevo (cotización).</td>
+                <td class="col-highlight">Opción Sí, Aprobar Ventas</td>
+                <td>Interactivo</td>
+                <td>Aprueba comercialmente la Nota de Pedido y deja comprometido el stock de los repuestos.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px; color: var(--color-success);">Opción Sí, Aprobar Ventas</td>
-                <td>Botón primario azul</td>
-                <td style="color: var(--color-success); font-weight: 600;">Interactivo</td>
-                <td>Da pase a la ventana de observaciones para guardar la orden aprobada por ventas (en verde).</td>
+                <td class="col-highlight">Campo Nota del Pedido</td>
+                <td>Opcional</td>
+                <td>Permite escribir indicaciones de entrega para almacenes (hasta 254 caracteres).</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Campo Observación / Detalle</td>
-                <td>Área de texto</td>
-                <td style="color: var(--color-text-muted); font-weight: 600;">Opcional</td>
-                <td>Permite redactar indicaciones de entrega y despacho con contador de hasta 254 caracteres.</td>
+                <td class="col-highlight">Opción Grabar Pedido</td>
+                <td>Activo</td>
+                <td>Registra la Nota de Pedido en DSI-NET ERP con las observaciones ingresadas.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Opción Grabar Pedido</td>
-                <td>Botón de acción final</td>
-                <td style="color: var(--color-success); font-weight: 600;">Activo</td>
-                <td>Confirma las observaciones y sincroniza formalmente la orden con DSI-NET ERP.</td>
+                <td class="col-highlight">Opción Histórico</td>
+                <td>Interactivo</td>
+                <td>Muestra la línea de tiempo con el avance de aprobaciones y labores en almacenes.</td>
               </tr>
               <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Badges de Estado (Post-grabado)</td>
-                <td>Etiquetas informativas</td>
-                <td style="color: var(--color-text-muted); font-weight: 600;">Lectura</td>
-                <td>Indican la situación de la orden (Abierta, Pendiente, Editable).</td>
-              </tr>
-              <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Opción Histórico</td>
-                <td>Botón de acción con icono</td>
-                <td style="color: var(--color-success); font-weight: 600;">Interactivo</td>
-                <td>Abre la línea de tiempo vertical con las etapas operativas y de almacenes.</td>
-              </tr>
-              <tr>
-                <td class="col-highlight" style="font-family: var(--font-mono); font-size: 12.5px;">Opción Comprobante</td>
-                <td>Botón de acción con icono</td>
-                <td style="color: var(--color-success); font-weight: 600;">Interactivo</td>
-                <td>Abre la vista previa del comprobante en A4 listo para imprimir o guardar en PDF.</td>
+                <td class="col-highlight">Opción Comprobante</td>
+                <td>Interactivo</td>
+                <td>Genera el documento de la Nota de Pedido en PDF listo para imprimir o compartir.</td>
               </tr>
             </tbody>
           </table>

@@ -137,7 +137,7 @@
       <!-- Encabezado de Página -->
       <h1 class="page-title">1.2 Autenticación para mayor seguridad</h1>
       <p class="lead-text">
-        Procedimiento de autenticación para el asesor comercial en campo vinculado al ERP central DSI-NET.
+        Procedimiento de acceso al aplicativo vinculado al sistema central DSI-NET ERP.
       </p>
       
       <!-- Nota descriptiva principal / Requisito ERP -->
@@ -145,73 +145,72 @@
         <span class="warning-icon">ℹ️</span>
         <div class="callout-content">
           <p>
-            <strong>Requisito de Seguridad ERP:</strong> Las cuentas de acceso del usuario deben ser previamente creadas y autorizadas por la administración central en DSI-NET para sincronizar las carteras de clientes y <strong>almacenes</strong> asignados.
+            <strong>Requisito de acceso:</strong> La cuenta de usuario debe estar previamente creada y habilitada por el administrador en DSI-NET ERP para sincronizar las carteras de clientes y los <strong>almacenes</strong> asignados.
           </p>
         </div>
       </div>
 
       <div class="callout-box">
-        <span class="warning-icon">ℹ️</span>
+        <span class="warning-icon">⚠️</span>
         <div class="callout-content">
           <p> 
-            <strong>IMPORTANTE:</strong> Tener en cuenta que el usuario que este iniciando sesión, tenga asignado un vendedor.
+            <strong>Importante:</strong> Verifica que el usuario con el que inicias sesión tenga asignado un <strong>asesor comercial</strong>; de lo contrario, no podrá registrar Notas de Pedido.
           </p>
         </div>
       </div>
 
       <!-- Casos de interfaz y comportamiento -->
       <section class="section-block">
-        <h2 class="section-title">Casos de interfaz y comportamiento</h2>
+        <h2 class="section-title">Estados de la pantalla de acceso</h2>
         <p class="section-subtext">
-          Comparativa de flujo operativo entre el estado normal de inicio y la validación obligatoria en terminal de campo.
+          Comportamiento visual durante el ingreso de datos, la validación de campos obligatorios y la selección de empresa.
         </p>
 
         <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr);">
           <div class="feature-card">
-            <h3>Caso A: Estado en reposo / Entrada activa</h3>
+            <h3>Caso A: Pantalla lista para ingresar</h3>
             <p>
-              Comportamiento inicial al abrir la aplicación en el terminal de campo. Los campos se encuentran listos para la autenticación para mayor seguridad con los datos corporativos autorizados.
+              Al abrir <strong>MOBILE</strong>, los campos se muestran habilitados para que el <strong>asesor comercial</strong> ingrese su correo y contraseña autorizados.
             </p>
             <p style="margin-top: 8px; font-weight: 600; font-size: 12px; color: var(--color-primary);">
-              Entrada estándar sin bloqueos
+              Ingreso directo con datos autorizados
             </p>
           </div>
 
           <div class="feature-card">
-            <h3>Caso B: Validación de campos requeridos (Error)</h3>
+            <h3>Caso B: Validación de campos vacíos</h3>
             <p>
-              Activado si el asesor comercial elige la opción "Ingresar" omitiendo campos requeridos o incompletos. Los campos vacíos resaltan con borde rojo y alerta visual de validación, previniendo el envío al servidor.
+              Si se pulsa la <strong>opción</strong> <em>Ingresar</em> dejando algún campo vacío o incompleto, los recuadros se marcan en rojo con un mensaje de alerta antes de conectar con el servidor.
             </p>
             <p style="margin-top: 8px; font-weight: 600; font-size: 12px; color: var(--color-warning);">
-              Retroalimentación visual obligatoria
+              Alerta visual de datos obligatorios
             </p>
           </div>
         </div>
       </section>
 
-     <!-- Capturas Móviles: 3 Estados de Autenticación Lado a Lado -->
+      <!-- Capturas Móviles: 3 Estados de Autenticación Lado a Lado -->
       <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr); align-items: start; margin-bottom: 32px;">
         
         <!-- Mockup Caso A -->
         <div class="mobile-showcase" style="margin: 0 auto;">
           <div class="mobile-mockup-frame">
-            <img src="IMAGENES/1-INTRODUCCION/1.2-AUTENTICACION/image 159.png" alt="Caso A: Reposo / Entrada activa" class="mobile-sharp-img">
+            <img src="IMAGENES/1-INTRODUCCION/1.2-AUTENTICACION/image 300.png" alt="Caso A: Pantalla lista para ingresar" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Caso A: Reposo / Entrada activa</span>
+          <span class="mobile-caption">Caso A: Pantalla lista para ingresar</span>
         </div>
 
         <!-- Mockup Caso B -->
         <div class="mobile-showcase" style="margin: 0 auto;">
           <div class="mobile-mockup-frame">
-            <img src="IMAGENES/1-INTRODUCCION/1.2-AUTENTICACION/image 160.png" alt="Caso B: Validación requerida (Error)" class="mobile-sharp-img">
+            <img src="IMAGENES/1-INTRODUCCION/1.2-AUTENTICACION/image 160.png" alt="Caso B: Validación de campos vacíos" class="mobile-sharp-img">
           </div>
-          <span class="mobile-caption">Caso B: Validación requerida (Error)</span>
+          <span class="mobile-caption">Caso B: Validación de campos vacíos (Error)</span>
         </div>
 
         <!-- Mockup Caso C: Selección de Empresa (Multiempresa) -->
         <div class="mobile-showcase" style="margin: 0 auto;">
           <div class="mobile-mockup-frame">
-            <!-- REEMPLAZA EL NOMBRE DEL ARCHIVO POR EL DE TU IMAGEN -->
             <img src="IMAGENES/1-INTRODUCCION/1.2-AUTENTICACION/image 233.png" alt="Caso C: Selección de Empresa asignada" class="mobile-sharp-img">
           </div>
           <span class="mobile-caption">Selección de empresa asignada (Multiempresa)</span>
@@ -219,11 +218,11 @@
 
       </div>
 
-      <!-- Ficha Técnica de Campos y Controles -->
+      <!-- Ficha Técnica de Campos y Controles (3 Columnas) -->
       <section class="section-block">
         <h2 class="section-title">Ficha técnica de campos y controles</h2>
         <p class="section-subtext">
-          Definición técnica de componentes de acceso y reglas de negocio aplicadas.
+          Detalle de los elementos disponibles en la pantalla de autenticación para mayor seguridad.
         </p>
 
         <div class="table-container">
@@ -231,35 +230,30 @@
             <thead>
               <tr>
                 <th>Campo / Control</th>
-                <th>Tipo de Entrada</th>
-                <th>Obligatorio</th>
-                <th>Descripción y Regla de Negocio</th>
+                <th>Estado</th>
+                <th>Descripción Funcional</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td class="col-highlight">Usuario</td>
-                <td>Correo electrónico</td>
-                <td>Sí</td>
-                <td>Correo corporativo del asesor comercial registrado en DSI-NET. Si se omite, muestra borde rojo y mensaje de campo requerido.</td>
+                <td>Obligatorio</td>
+                <td>Correo corporativo del asesor comercial registrado en DSI-NET ERP. Si se deja vacío, se resalta en rojo.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Contraseña</td>
-                <td>Alfanumérico protegido</td>
-                <td>Sí</td>
-                <td>Clave cifrada con opción interactiva para alternar visibilidad. Si se omite, muestra borde e icono en rojo.</td>
+                <td>Obligatorio</td>
+                <td>Clave de acceso con opción para mostrar u ocultar los caracteres. Si se omite, muestra alerta en rojo.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Opción Recordar sesión</td>
-                <td>Casilla de verificación</td>
                 <td>Opcional</td>
-                <td>Mantiene activa la sesión para operar en campo sin reingresar datos continuamente.</td>
+                <td>Mantiene la sesión abierta en el dispositivo para trabajar en campo sin volver a iniciar sesión constantemente.</td>
               </tr>
               <tr>
                 <td class="col-highlight">Opción Ingresar</td>
-                <td>Opción de acción primaria</td>
-                <td>Sí</td>
-                <td>Valida los datos de acceso contra el ERP y descarga carteras de clientes y almacenes zonales asignados.</td>
+                <td>Activo</td>
+                <td>Verifica los datos en DSI-NET ERP y descarga las empresas, clientes y almacenes asignados.</td>
               </tr>
             </tbody>
           </table>
